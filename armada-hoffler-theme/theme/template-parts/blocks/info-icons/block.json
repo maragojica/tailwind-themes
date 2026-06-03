@@ -1,0 +1,15 @@
+{
+    "name": "acf/infoicons",
+    "title": "Info Icons",
+    "description": "A call to action section with a icons, heading, description, and buttons.",
+    "category": "armada-hoffer",
+    "icon": "forms",
+    "keywords": ["info", "info cta", "call to action info"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "info-icons.php"
+    },
+    "supports": {
+        "anchor": true
+    }  
+}

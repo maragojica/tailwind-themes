@@ -1,0 +1,20 @@
+{
+    "name": "acf/logos-slider",
+    "title": "Logos Slider",
+    "description": "A versatile logos slider block for displaying multiple logos in a carousel format.",
+    "category": "ROS Blocks",
+    "icon": "leftright",
+    "keywords": ["logos slider", "carousel", "logos"],
+
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "logos-slider.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },    
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3 
+}

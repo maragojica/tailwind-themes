@@ -1,0 +1,15 @@
+{
+    "name": "acf/banner-cta",
+    "title": "Banner CTA",
+    "description": "A call to action for contact section with a background image, heading, description, and buttons.",
+    "category": "armada-hoffer",
+    "icon": "align-full-width",
+    "keywords": ["cta", "cta banner", "call to action contact"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "banner-cta.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

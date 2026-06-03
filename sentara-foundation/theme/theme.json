@@ -1,0 +1,104 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "background",
+					"color": "#ffffff",
+					"name": "Background"
+				},
+				{
+					"slug": "foreground",
+					"color": "#333131",
+					"name": "Foreground"
+				},
+				{
+					"slug": "foreground-light",
+					"color": "#E1D5D1",
+					"name": "Foreground Light"
+				},
+				{
+					"slug": "foreground-dark",
+					"color": "#171717",
+					"name": "Foreground Dark"
+				},
+				{
+					"slug": "primary",
+					"color": "#3B3BA8",
+					"name": "Primary"
+				},
+				{
+					"slug": "primary-light",
+					"color": "#8989CB",
+					"name": "Primary Light"
+				},
+				{
+					"slug": "primary-dark",
+					"color": "#2F2F86",
+					"name": "Primary Dark"
+				},				
+				{
+					"slug": "secondary",
+					"color": "#B4C4FC",
+					"name": "Secondary"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#F7F3F1",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#227066",
+					"name": "Quaternary"
+				},
+				{
+					"slug": "quaternary-medium",
+					"color": "#A9EDCE",
+					"name": "Quaternary Medium"
+				},
+				{
+					"slug": "quaternary-light",
+					"color": "#7AA9A3",
+					"name": "Quaternary Light"
+				},
+				{
+					"slug": "quaternary-dark",
+					"color": "#0D5B51",
+					"name": "Quaternary Dark"
+				},
+				{
+					"slug": "quinternary",
+					"color": "#8E0000",
+					"name": "Quinternary"
+				},
+				{
+					"slug": "quinternary-light",
+					"color": "#B66666",
+					"name": "Quinternary Light"
+				},
+				{
+					"slug": "quinternary-medium",
+					"color": "#FFB6A2",
+					"name": "Quinternary Medium"
+				},
+				{
+					"slug": "quinternary-dark",
+					"color": "#700600",
+					"name": "Quinternary Dark"
+				},
+				{
+					"slug": "accent",
+					"color": "#F5F0EE",
+					"name": "Accent"
+				}
+			]
+		},
+		"layout": {
+			"contentSize": "81.25rem",
+			"wideSize": "89.375rem" 
+		}
+	}
+}

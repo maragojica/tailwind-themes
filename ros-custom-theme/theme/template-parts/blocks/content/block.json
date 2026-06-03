@@ -1,0 +1,19 @@
+{
+    "name": "acf/content",
+    "title": "Content",
+    "description": "A general content section.",
+    "category": "ROS Blocks",
+    "icon": "format-aside",
+    "keywords": ["content text", "info text", "text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "content.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },    
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3 
+}

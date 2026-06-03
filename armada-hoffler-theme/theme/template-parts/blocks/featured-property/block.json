@@ -1,0 +1,15 @@
+{
+    "name": "acf/featured-property",
+    "title": "Featured Property",
+    "description": "A featured property content block that supports image and title.",
+    "category": "armada-hoffer",
+    "icon": "superhero-alt",
+    "keywords": ["content featured property", "back and forth featured property", "media featured property and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "featured-property.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

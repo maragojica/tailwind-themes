@@ -1,0 +1,19 @@
+{
+    "name": "acf/call-to-action",
+    "title": "Call to Action",
+    "description": "A versatile call-to-action block for full width and content block that supports media and text sections with buttons. The column order is reversible for flexible layout options.",
+    "category": "ROS Blocks",
+    "icon": "megaphone",
+    "keywords": ["info action block", "call to action", "media video and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "call-to-action.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },    
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3
+}

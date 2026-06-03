@@ -1,0 +1,19 @@
+{
+    "name": "acf/cards-media",
+    "title": "Cards Media",
+    "description": "A section featuring cards with text and an optional media element. The column layout is flexible and can be adjusted as needed.",
+    "category": "ROS Blocks",
+    "icon": "excerpt-view",
+    "keywords": ["info", "cards media", "call to action info"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "cards-media.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },    
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3
+}

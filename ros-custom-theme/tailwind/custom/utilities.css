@@ -1,0 +1,227 @@
+/**
+ * Custom styles to immediately follow Tailwind’s `utilities` layer
+ *
+ * Add your own utility classes to this theme. Complex utility classes should
+ * be added using Tailwind’s plugin system:
+ *
+ * https://tailwindcss.com/docs/adding-custom-styles#adding-custom-utilities
+ */
+
+ @layer utilities {
+  
+  /* ==========================================
+   TEXT COLOR UTILITIES
+   ========================================== */
+
+/* Neutral Colors */
+.text-background {
+  color: var(--wp--preset--color--background) !important;
+}
+.text-foreground {
+  color: var(--wp--preset--color--foreground) !important;
+}
+
+/* Primary Colors */
+.text-primary {
+  color: var(--wp--preset--color--primary) !important;
+}
+.text-primary-light {
+  color: var(--wp--preset--color--primary-light) !important;
+}
+.text-primary-dark {
+  color: var(--wp--preset--color--primary-dark) !important;
+}
+
+/* Secondary Colors */
+.text-secondary {
+  color: var(--wp--preset--color--secondary) !important;
+}
+.text-secondary-light {
+  color: var(--wp--preset--color--secondary-light) !important;
+}
+.text-secondary-dark {
+  color: var(--wp--preset--color--secondary-dark) !important;
+}
+
+/* Tertiary Colors */
+.text-tertiary {
+  color: var(--wp--preset--color--tertiary) !important;
+}
+.text-tertiary-light {
+  color: var(--wp--preset--color--tertiary-light) !important;
+}
+.text-tertiary-dark {
+  color: var(--wp--preset--color--tertiary-dark) !important;
+}
+
+/* Quaternary Colors */
+.text-quaternary {
+  color: var(--wp--preset--color--quaternary) !important;
+}
+.text-quaternary-light {
+  color: var(--wp--preset--color--quaternary-light) !important;
+}
+.text-quaternary-dark {
+  color: var(--wp--preset--color--quaternary-dark) !important;
+}
+
+/* Quinternary Colors */
+.text-quinternary {
+  color: var(--wp--preset--color--quinternary) !important;
+}
+.text-quinternary-light {
+  color: var(--wp--preset--color--quinternary-light) !important;
+}
+.text-quinternary-dark {
+  color: var(--wp--preset--color--quinternary-dark) !important;
+}
+
+/* ==========================================
+   BACKGROUND COLOR UTILITIES
+   ========================================== */
+
+/* Neutral Colors */
+.bg-background {
+  background-color: var(--wp--preset--color--background) !important;
+}
+.bg-foreground {
+  background-color: var(--wp--preset--color--foreground) !important;
+}
+
+/* Primary Colors */
+.bg-primary {
+  background-color: var(--wp--preset--color--primary) !important;
+}
+.bg-primary-light {
+  background-color: var(--wp--preset--color--primary-light) !important;
+}
+.bg-primary-dark {
+  background-color: var(--wp--preset--color--primary-dark) !important;
+}
+
+/* Secondary Colors */
+.bg-secondary {
+  background-color: var(--wp--preset--color--secondary) !important;
+}
+.bg-secondary-light {
+  background-color: var(--wp--preset--color--secondary-light) !important;
+}
+.bg-secondary-dark {
+  background-color: var(--wp--preset--color--secondary-dark) !important;
+}
+
+/* Tertiary Colors */
+.bg-tertiary {
+  background-color: var(--wp--preset--color--tertiary) !important;
+}
+.bg-tertiary-light {
+  background-color: var(--wp--preset--color--tertiary-light) !important;
+}
+.bg-tertiary-dark {
+  background-color: var(--wp--preset--color--tertiary-dark) !important;
+}
+
+/* Quaternary Colors */
+.bg-quaternary {
+  background-color: var(--wp--preset--color--quaternary) !important;
+}
+.bg-quaternary-light {
+  background-color: var(--wp--preset--color--quaternary-light) !important;
+}
+.bg-quaternary-dark {
+  background-color: var(--wp--preset--color--quaternary-dark) !important;
+}
+
+/* Quinternary Colors */
+.bg-quinternary {
+  background-color: var(--wp--preset--color--quinternary) !important;
+}
+.bg-quinternary-light {
+  background-color: var(--wp--preset--color--quinternary-light) !important;
+}
+.bg-quinternary-dark {
+  background-color: var(--wp--preset--color--quinternary-dark) !important;
+}
+
+/* ==========================================
+   BORDER COLOR UTILITIES
+   ========================================== */
+
+/* Neutral Colors */
+.border-background {
+  border-color: var(--wp--preset--color--background) !important;
+}
+.border-foreground {
+  border-color: var(--wp--preset--color--foreground) !important;
+}
+
+/* Primary Colors */
+.border-primary {
+  border-color: var(--wp--preset--color--primary) !important;
+}
+.border-primary-light {
+  border-color: var(--wp--preset--color--primary-light) !important;
+}
+.border-primary-dark {
+  border-color: var(--wp--preset--color--primary-dark) !important;
+}
+
+/* Secondary Colors */
+.border-secondary {
+  border-color: var(--wp--preset--color--secondary) !important;
+}
+.border-secondary-light {
+  border-color: var(--wp--preset--color--secondary-light) !important;
+}
+.border-secondary-dark {
+  border-color: var(--wp--preset--color--secondary-dark) !important;
+}
+
+/* Tertiary Colors */
+.border-tertiary {
+  border-color: var(--wp--preset--color--tertiary) !important;
+}
+.border-tertiary-light {
+  border-color: var(--wp--preset--color--tertiary-light) !important;
+}
+.border-tertiary-dark {
+  border-color: var(--wp--preset--color--tertiary-dark) !important;
+}
+
+/* Quaternary Colors */
+.border-quaternary {
+  border-color: var(--wp--preset--color--quaternary) !important;
+}
+.border-quaternary-light {
+  border-color: var(--wp--preset--color--quaternary-light) !important;
+}
+.border-quaternary-dark {
+  border-color: var(--wp--preset--color--quaternary-dark) !important;
+}
+
+/* Quinternary Colors */
+.border-quinternary {
+  border-color: var(--wp--preset--color--quinternary) !important;
+}
+.border-quinternary-light {
+  border-color: var(--wp--preset--color--quinternary-light) !important;
+}
+.border-quinternary-dark {
+  border-color: var(--wp--preset--color--quinternary-dark) !important;
+}
+  
+  /* Background Position Utilities */
+  .bg-center { background-position: center; }
+  .bg-top { background-position: top; }
+  .bg-bottom { background-position: bottom; }
+  .bg-left { background-position: left; }
+  .bg-right { background-position: right; }
+  .bg-left-top { background-position: left top; }
+  .bg-left-bottom { background-position: left bottom; }
+  .bg-right-top { background-position: right top; }
+  .bg-right-bottom { background-position: right bottom; }
+}
+
+
+
+

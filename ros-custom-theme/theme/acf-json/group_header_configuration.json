@@ -1,0 +1,4157 @@
+{
+    "key": "group_header_configuration",
+    "title": "Theme Header Settings",
+    "fields": [
+        {
+            "key": "field_header_layout_select",
+            "label": "Header Layout",
+            "name": "header_layout",
+            "aria-label": "",
+            "type": "radio",
+            "instructions": "Select your header layout style",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "logo-left-menu-right": "Logo Left - Menu Right & Search",
+                "logo-center-menu-below": "Logo Center - Menu Below (Coming Soon)",
+                "logo-center-menu-split": "Logo Center - Menu Split (Coming Soon)"
+            },
+            "default_value": "logo-left-menu-right",
+            "return_format": "value",
+            "allow_null": 0,
+            "other_choice": 0,
+            "allow_in_bindings": 1,
+            "layout": "vertical",
+            "save_other_choice": 0
+        },
+        {
+            "key": "field_header_preview_logo_left",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_layout_select",
+                        "operator": "==",
+                        "value": "logo-left-menu-right"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<div style='background:#f9f9f9;padding:15px;border-radius:8px;margin:15px 0;'>\r\n  <strong style='display:block;margin-bottom:10px;'>Layout Preview:<\/strong>\r\n  <img src='\/wp-content\/themes\/ros-custom-theme\/theme\/template-parts\/layout\/headers-parts\/header-layouts-img\/header-part-1.png' \r\n       alt='Header Layout 1 Preview'\r\n       style='width:100%;max-width:800px;height:auto;border:1px solid #ddd;border-radius:4px;'>\r\n<\/div>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_tab_structure",
+            "label": "Structure & Alignment",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_header_container_type",
+            "label": "Container Type",
+            "name": "header_container_type",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Content width behavior",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "container": "Container (Boxed)",
+                "w-full": "Full Width"
+            },
+            "default_value": "container",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_header_menu_position",
+            "label": "Menu Position",
+            "name": "header_menu_position",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Horizontal alignment of navigation menu",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_layout_select",
+                        "operator": "==",
+                        "value": "logo-left-menu-right"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "left": "Left",
+                "center": "Center",
+                "right": "Right"
+            },
+            "default_value": "right",
+            "allow_null": 0,
+            "return_format": "value",
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_697b969a7925e",
+            "label": "Display Top Header",
+            "name": "header_show_top",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show top header.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_header_show_search",
+            "label": "Display Search",
+            "name": "header_show_search",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show search icon and popup",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_header_sticky",
+            "label": "Sticky on Scroll",
+            "name": "header_sticky",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Enable sticky header behavior",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_69f0cd9ecc0f9",
+            "label": "Add Sticky Shadow?",
+            "name": "add_sticky_header_shadow",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Enable sticky header shadow",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_sticky",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_header_show_cta",
+            "label": "Display CTA Button",
+            "name": "header_show_cta",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show call-to-action button",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_69cfd36fab343",
+            "label": "Display Header Info Menu?",
+            "name": "show_info_menu",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show additional menu items.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_tab_logo_settings",
+            "label": "Logo Settings",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_logo_settings_info",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Logo Size Settings<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Control the size of your logo for desktop and mobile devices. You can use the same size for both or set different sizes.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_logo_size_desktop_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:20px 0 10px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Desktop Logo Size<\/h4>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_logo_desktop_height",
+            "label": "Desktop Logo Height",
+            "name": "logo_desktop_height",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Maximum height of logo in pixels (recommended: 40-60px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 51,
+            "min": 20,
+            "max": 120,
+            "step": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_logo_desktop_width",
+            "label": "Desktop Logo Max Width",
+            "name": "logo_desktop_width",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Maximum width of logo in pixels (leave empty for auto)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "min": "",
+            "max": "",
+            "step": 1,
+            "placeholder": "auto",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_logo_scrolled_desktop_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:20px 0 10px 0;padding:10px;background:#f0f6fc;border-left:4px solid #0284c7;'>Sticky\/Scrolled Logo Size (Desktop)<\/h4><p style='margin:0;font-style:italic;color:#666;'>Logo size when header is scrolled\/sticky<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_logo_scrolled_same_as_desktop",
+            "label": "Use Same Size When Scrolled",
+            "name": "logo_scrolled_same_as_desktop",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Keep logo the same size when header is sticky",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_logo_scrolled_height",
+            "label": "Scrolled Logo Height",
+            "name": "logo_scrolled_height",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Height when scrolled (typically smaller, e.g., 40px)",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_logo_scrolled_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 40,
+            "min": 20,
+            "max": 100,
+            "step": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_logo_scrolled_width",
+            "label": "Scrolled Logo Max Width",
+            "name": "logo_scrolled_width",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Maximum width when scrolled (leave empty for auto)",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_logo_scrolled_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "min": "",
+            "max": "",
+            "step": 1,
+            "placeholder": "auto",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_logo_size_mobile_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 10px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Mobile Logo Size<\/h4>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_logo_mobile_same_as_desktop",
+            "label": "Use Desktop Size for Mobile",
+            "name": "logo_mobile_same_as_desktop",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Use the same logo size on mobile devices",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_logo_mobile_height",
+            "label": "Mobile Logo Height",
+            "name": "logo_mobile_height",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Maximum height on mobile (recommended: 32-45px)",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_logo_mobile_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 38,
+            "min": 20,
+            "max": 80,
+            "step": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_logo_mobile_width",
+            "label": "Mobile Logo Max Width",
+            "name": "logo_mobile_width",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Maximum width on mobile (leave empty for auto)",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_logo_mobile_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "min": "",
+            "max": "",
+            "step": 1,
+            "placeholder": "auto",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_logo_transition_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 10px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Animation Settings<\/h4>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_logo_transition_speed",
+            "label": "Logo Transition Speed",
+            "name": "logo_transition_speed",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Animation speed when logo size changes (e.g., on scroll)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "0.2": "Fast (0.2s)",
+                "0.3": "Normal (0.3s)",
+                "0.4": "Slow (0.4s)",
+                "0.5": "Very Slow (0.5s)"
+            },
+            "default_value": "0.3",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_logo_object_fit",
+            "label": "Logo Scaling Mode",
+            "name": "logo_object_fit",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "How logo should fit within dimensions",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "contain": "Contain (maintain aspect ratio, fit within box)",
+                "cover": "Cover (fill box, may crop)",
+                "scale-down": "Scale Down (shrink if needed)",
+                "none": "None (original size)"
+            },
+            "default_value": "contain",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_tab_spacing",
+            "label": "Spacing & Padding",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_spacing_desktop_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 10px 0;padding:10px;background:%23f5f5f5;'>Desktop Padding (≥1024px)<\/h3>\r\nControls the spacing inside the header on desktop screens (1024px and above).",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_header_padding_top_desktop",
+            "label": "Top",
+            "name": "header_padding_top_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "24px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_header_padding_bottom_desktop",
+            "label": "Bottom",
+            "name": "header_padding_bottom_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "24px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_header_padding_left_desktop",
+            "label": "Left",
+            "name": "header_padding_left_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "39px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_header_padding_right_desktop",
+            "label": "Right",
+            "name": "header_padding_right_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "39px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spacing_mobile_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:20px 0 10px 0;padding:10px;background:%23f5f5f5;'>Mobile Padding (<1024px)<\/h3>\r\nControls the spacing inside the header on mobile and tablet screens (below 1024px).",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_header_padding_top_mobile",
+            "label": "Top",
+            "name": "header_padding_top_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "22px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_header_padding_bottom_mobile",
+            "label": "Bottom",
+            "name": "header_padding_bottom_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "22px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_header_padding_left_mobile",
+            "label": "Left",
+            "name": "header_padding_left_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "22px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_header_padding_right_mobile",
+            "label": "Right",
+            "name": "header_padding_right_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "22px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995f97a3f837",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 10px 0;padding:10px;background:%23f5f5f5;'>Navigation Spacing<\/h3>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_6995f9953f838",
+            "label": "Navigations Paddings",
+            "name": "navigations_paddings",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Controls the horizontal space between header elements (e.g., logo, navigation menu, search, buttons).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "46px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995f9b33f839",
+            "label": "Navigation Menu Item",
+            "name": "navigation_menu_item",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Controls the horizontal space between main navigation items on desktop (e.g., Home, About).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "35px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995fa4d6a6cd",
+            "label": "Submenu Vertical Padding",
+            "name": "submenu_vertical_padding",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Controls the vertical spacing (top and bottom padding) inside submenu dropdown items.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "34px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995fb016a6ce",
+            "label": "Submenu Horizontal Padding",
+            "name": "submenu_horizontal_padding",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Controls the horizontal spacing (left and right padding) inside submenu dropdown items.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "29px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995fca07e459",
+            "label": "Submenu Items Gap (Desktop)",
+            "name": "submenu_items_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Controls the extra spacing between individual submenu items on desktop, in addition to any padding applied inside each item.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69973bf6474f2",
+            "label": "Submenu Items Gap (Mobile)",
+            "name": "submenu_items_gap_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Controls the extra spacing between individual submenu items on mobile, in addition to any padding applied inside each item.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "2px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69e8decabea3a",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 10px 0;padding:10px;background:%23f5f5f5;'>Search Spacing<\/h3>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69e8df04bea3b",
+            "label": "Search Left Gap (desktop)",
+            "name": "search_left_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Controls the horizontal spacing to the left of the search box on desktop navigation. This setting adds extra space before the icon, helping maintain proper alignment and visual balance within other elements.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.2rem",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69e8e0f3228b5",
+            "label": "Search + CTA Gap (desktop)",
+            "name": "search_cta_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Controls the horizontal spacing between the search element and the call-to-action on desktop navigation. This setting adds extra space between the two components, helping maintain clear alignment.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "50px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697b900b00a33",
+            "label": "Menu Options",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_697b936b0637f",
+            "label": "Header Desktop Menu",
+            "name": "header_desktop_menu",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "3": "Primary Menu",
+                "4": "Mobile Menu"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_697b93d706380",
+            "label": "Header Mobile Menu",
+            "name": "header_mobile_menu",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "3": "Primary Menu",
+                "4": "Mobile Menu"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_697b930e00a34",
+            "label": "Header Top Menu",
+            "name": "header_top_menu",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "18": "Header Top"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69cfd441f9b2d",
+            "label": "Header Info Menu",
+            "name": "header_info_menu",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69cfd36fab343",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "17": "Info Menu"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_tab_search_colors",
+            "label": "Search Styling",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_search_position",
+            "label": "Search Position",
+            "name": "search_position",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Where search appears relative to CTA",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "before-cta": "Before CTA Button",
+                "after-cta": "After CTA Button"
+            },
+            "default_value": "before-cta",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_search_popup_bg",
+            "label": "Popup Background",
+            "name": "search_popup_bg",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color for search popup overlay",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "tertiary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_search_field_border",
+            "label": "Field Border Color",
+            "name": "search_field_border",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "foreground-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_698f35787e038",
+            "label": "Search Text Color",
+            "name": "search_text_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_69cfc1ebeb9b7",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "tertiary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_698f38857e039",
+            "label": "Search Text Color (Hover)",
+            "name": "search_text_color_hover",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_69cfc1ebeb9b7",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "tertiary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_search_text_color",
+            "label": "Input Text Color",
+            "name": "input_text_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "tertiary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_698f3b2ec215e",
+            "label": "Submit Button Text Color",
+            "name": "search_button_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "tertiary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_698f3c6bc215f",
+            "label": "Submit Button Text Color (Hover)",
+            "name": "search_button_color_hover",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_search_button_bg",
+            "label": "Submit Button BG",
+            "name": "search_button_bg",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "quinternary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_698f3aa8c215d",
+            "label": "Submit Button BG (Hover)",
+            "name": "search_button_bg_hover",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "quaternary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69973ffeef06c",
+            "label": "Submit Button Color (Mobile)",
+            "name": "search_button_color_mobile",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69de59a13a1a0",
+            "label": "Use Custom Search Icon",
+            "name": "use_custom_search_icon",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_69cfc47b2c6ab",
+            "label": "Search Icon SVG",
+            "name": "search_icon_svg",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Paste your SVG code here. The <svg> tag must include aria-hidden=\"true\" and focusable=\"false\" for ADA compliance. Use fill=\"currentColor\" or stroke=\"currentColor\" so the icon inherits its color from the search button color setting.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_69de59a13a1a0",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"15\" height=\"14\" viewBox=\"0 0 15 14\" fill=\"none\" aria-hidden=\"true\">\r\n\t\t\t\t\t\t<path d=\"M6 1.75C8.34721 1.75 10.25 3.65279 10.25 6C10.25 8.34721 8.34721 10.25 6 10.25C3.65279 10.25 1.75 8.34721 1.75 6C1.75 3.65279 3.65279 1.75 6 1.75Z\" stroke=\"currentColor\" stroke-width=\"1.5\"\/>\r\n\t\t\t\t\t\t<path d=\"M5.99995 10.2858C8.36688 10.2858 10.2857 8.367 10.2857 6.00007C10.2857 3.63313 8.36688 1.71436 5.99995 1.71436C3.63301 1.71436 1.71423 3.63313 1.71423 6.00007C1.71423 8.367 3.63301 10.2858 5.99995 10.2858Z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-miterlimit=\"10\"\/>\r\n\t\t\t\t\t\t<path d=\"M9 9L13.4249 12.9591\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-miterlimit=\"10\" stroke-linecap=\"round\"\/>\r\n\t\t\t\t\t<\/svg>",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "rows": "",
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_69cfc1ebeb9b7",
+            "label": "Show Search Text?",
+            "name": "show_search_text",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_69cfc2f375398",
+            "label": "Show Search Divider?",
+            "name": "show_search_divider",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_69cfc31175399",
+            "label": "Search Divider Color",
+            "name": "search_divider_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69cfc2f375398",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69cfca5afabcb",
+            "label": "Search Divider Margin",
+            "name": "search_divider_margin",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69cfc2f375398",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "32px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tab_header_colors",
+            "label": "Header Colors",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_header_colors_desktop_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Desktop Header Colors<\/h3>",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_header_background_color",
+            "label": "Header Background Color",
+            "name": "header_background_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color for main header",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "transparent": "Transparent",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "transparent",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_header_scrolled_bg_color",
+            "label": "Sticky\/Scrolled Header Background",
+            "name": "header_scrolled_bg_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background when header is sticky",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-main": "Same as Main Header",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "tertiary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_menu_colors_desktop_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 12px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Desktop Menu Colors<\/h4>",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_menu_text_color",
+            "label": "Menu Text Color",
+            "name": "menu_text_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Default menu item text color",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "tertiary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_menu_hover_color",
+            "label": "Menu Hover Color",
+            "name": "menu_hover_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text color on hover",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_menu_active_color",
+            "label": "Active Menu Item Color",
+            "name": "menu_active_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Current page menu item color",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-hover": "Same as Hover",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "same-as-hover",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_menu_focus_color",
+            "label": "Menu Focus Color",
+            "name": "menu_focus_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Focus state color (keyboard navigation)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-hover": "Same as Hover",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "same-as-hover",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_menu_underline_color",
+            "label": "Menu Underline Color",
+            "name": "menu_underline_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color of hover\/active underline animation",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-hover": "Same as Hover",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "same-as-hover",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_submenu_colors_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 12px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Desktop Submenu (Dropdown) Colors<\/h4>",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_submenu_bg_color",
+            "label": "Submenu Background",
+            "name": "submenu_bg_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color for dropdown menus",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "tertiary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_submenu_text_color",
+            "label": "Submenu Text Color",
+            "name": "submenu_text_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text color in dropdown",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-main-menu": "Same as Main Menu",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "same-as-main-menu",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_submenu_hover_text",
+            "label": "Submenu Hover Text Color",
+            "name": "submenu_hover_text",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text color on hover in submenu",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-main-hover": "Same as Main Menu Hover",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "same-as-main-hover",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_submenu_hover_bg",
+            "label": "Submenu Hover Background",
+            "name": "submenu_hover_bg",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color on hover in submenu",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_mobile_colors_header_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:30px 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Mobile Menu Colors<\/h3>",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_mobile_use_desktop_colors",
+            "label": "Use Desktop Colors for Mobile",
+            "name": "mobile_use_desktop_colors",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Enable to use same colors as desktop menu (ignores mobile-specific settings below)",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_mobile_menu_bg",
+            "label": "Mobile Menu Background",
+            "name": "mobile_menu_bg",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color for mobile slide-out menu",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_use_desktop_colors",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69973d2294561",
+            "label": "Mobile Submenu Background",
+            "name": "mobile_submenu_bg",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color for mobile submenu",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_use_desktop_colors",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_mobile_menu_text",
+            "label": "Mobile Menu Text Color",
+            "name": "mobile_menu_text",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text color for mobile menu items",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_use_desktop_colors",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_mobile_menu_active",
+            "label": "Mobile Active Item Color",
+            "name": "mobile_menu_active",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Active\/current page color in mobile",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_use_desktop_colors",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_mobile_menu_border",
+            "label": "Mobile Menu Border Color",
+            "name": "mobile_menu_border",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Border\/divider color in mobile menu",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_use_desktop_colors",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_mobile_icon_color",
+            "label": "Mobile Menu Icon Color",
+            "name": "mobile_icon_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color for hamburger and close icons",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_use_desktop_colors",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69e8fba36891c",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:30px 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Top Bar Colors<\/h3>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_top_bar_use_info_styles",
+            "label": "Use Same Colors as Main Menu",
+            "name": "top_bar_use_info_styles",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "When enabled, the top bar menu inherits text and hover colors from the main desktop menu\/info menu settings",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_top_bar_text_color",
+            "label": "Top Bar Menu Text Color",
+            "name": "top_bar_text_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text color for top bar menu links",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_top_bar_use_info_styles",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_top_bar_hover_color",
+            "label": "Top Bar Menu Hover Color",
+            "name": "top_bar_hover_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text color on hover for top bar menu links",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_top_bar_use_info_styles",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69860e78621a4",
+            "label": "CTA Buttons",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_697b94c68b92d",
+            "label": "Header Buttons Desktop",
+            "name": "header_buttons_desktop",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add Button",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_698a09440ca38",
+                    "label": "Button",
+                    "name": "button",
+                    "aria-label": "",
+                    "type": "link",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "allow_in_bindings": 1,
+                    "parent_repeater": "field_697b94c68b92d"
+                },
+                {
+                    "key": "field_698a09550ca39",
+                    "label": "Button Style",
+                    "name": "button_style",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "btn_fill_primary": "Primary Fill",
+                        "btn_outline_primary": "Primary Outline",
+                        "btn_fill_secondary": "Secondary Fill",
+                        "btn_outline_secondary": "Secondary Outline"
+                    },
+                    "default_value": "btn_fill_primary",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "allow_in_bindings": 1,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_697b94c68b92d"
+                },
+                {
+                    "key": "field_698a09dd54533",
+                    "label": "Button Size",
+                    "name": "button_size",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "small": "Small",
+                        "medium": "Medium",
+                        "large": "Large"
+                    },
+                    "default_value": "medium",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "allow_in_bindings": 1,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_697b94c68b92d"
+                },
+                {
+                    "key": "field_698a0a3954534",
+                    "label": "Button Action",
+                    "name": "button_action",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "default": "Default",
+                        "is_external": "External",
+                        "is_download": "Download",
+                        "is_email": "Email",
+                        "is_user": "User",
+                        "custom": "Custom"
+                    },
+                    "default_value": "default",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "allow_in_bindings": 1,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_697b94c68b92d"
+                },
+                {
+                    "key": "field_698a0af954535",
+                    "label": "Icon SVG",
+                    "name": "icon_svg",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "Upload SVG icon only (18x18px). <br>\r\nFor ADA compliance: <br>\r\n- SVG must include: aria-hidden=\"true\", focusable=\"false\" and fill=\"currentColor\". <br>\r\n- Decorative icons only - screen readers will use menu text.<br>\r\n- Link uses \"Follow us on [Platform Name], opens in new tab\" for accessibility. <br>",
+                    "required": 1,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_698a0a3954534",
+                                "operator": "==",
+                                "value": "custom"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_width": 18,
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": 18,
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": "svg",
+                    "allow_in_bindings": 1,
+                    "preview_size": "thumbnail",
+                    "parent_repeater": "field_697b94c68b92d"
+                },
+                {
+                    "key": "field_698a0b5554536",
+                    "label": "Icon Align",
+                    "name": "icon_align",
+                    "aria-label": "",
+                    "type": "button_group",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_698a0a3954534",
+                                "operator": "!=",
+                                "value": "default"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "left": "Left",
+                        "right": "Right"
+                    },
+                    "default_value": "right",
+                    "return_format": "value",
+                    "allow_null": 0,
+                    "allow_in_bindings": 1,
+                    "layout": "horizontal",
+                    "parent_repeater": "field_697b94c68b92d"
+                }
+            ]
+        },
+        {
+            "key": "field_698b7147eb7a2",
+            "label": "Add Mobile Buttons?",
+            "name": "add_mobile_buttons",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_697b94e28b92e",
+            "label": "Use Different Mobile Buttons?",
+            "name": "use_different_mobile_buttons",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_header_show_cta",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_698b7147eb7a2",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_698a0ce58370c",
+            "label": "Header Buttons Mobile",
+            "name": "header_buttons_mobile",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b94e28b92e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add Button",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_698a0ce68370d",
+                    "label": "Button",
+                    "name": "button",
+                    "aria-label": "",
+                    "type": "link",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "allow_in_bindings": 1,
+                    "parent_repeater": "field_698a0ce58370c"
+                },
+                {
+                    "key": "field_698a0ce68370e",
+                    "label": "Button Style",
+                    "name": "button_style",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "btn_fill_primary": "Primary Fill",
+                        "btn_outline_primary": "Primary Outline",
+                        "btn_fill_secondary": "Secondary Fill",
+                        "btn_outline_secondary": "Secondary Outline"
+                    },
+                    "default_value": "btn_fill_primary",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "allow_in_bindings": 1,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_698a0ce58370c"
+                },
+                {
+                    "key": "field_698a0ce68370f",
+                    "label": "Button Size",
+                    "name": "button_size",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "small": "Small",
+                        "medium": "Medium",
+                        "large": "Large"
+                    },
+                    "default_value": "medium",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "allow_in_bindings": 1,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_698a0ce58370c"
+                },
+                {
+                    "key": "field_698a0ce683710",
+                    "label": "Button Action",
+                    "name": "button_action",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "default": "Default",
+                        "is_external": "External",
+                        "is_download": "Download",
+                        "is_email": "Email",
+                        "is_user": "User",
+                        "custom": "Custom"
+                    },
+                    "default_value": "default",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "allow_in_bindings": 1,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_698a0ce58370c"
+                },
+                {
+                    "key": "field_698a0ce683711",
+                    "label": "Icon SVG",
+                    "name": "icon_svg",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "Upload SVG icon only (18x18px). <br>\r\nFor ADA compliance: <br>\r\n- SVG must include: aria-hidden=\"true\", focusable=\"false\" and fill=\"currentColor\". <br>\r\n- Decorative icons only - screen readers will use menu text.<br>\r\n- Link uses \"Follow us on [Platform Name], opens in new tab\" for accessibility. <br>",
+                    "required": 1,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_698a0ce683710",
+                                "operator": "==",
+                                "value": "custom"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_width": 18,
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": 18,
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": "svg",
+                    "allow_in_bindings": 1,
+                    "preview_size": "thumbnail",
+                    "parent_repeater": "field_698a0ce58370c"
+                },
+                {
+                    "key": "field_698a0ce683712",
+                    "label": "Icon Align",
+                    "name": "icon_align",
+                    "aria-label": "",
+                    "type": "button_group",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_698a0ce683710",
+                                "operator": "==",
+                                "value": "default"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "left": "Left",
+                        "right": "Right"
+                    },
+                    "default_value": "right",
+                    "return_format": "value",
+                    "allow_null": 0,
+                    "allow_in_bindings": 1,
+                    "layout": "horizontal",
+                    "parent_repeater": "field_698a0ce58370c"
+                }
+            ]
+        },
+        {
+            "key": "field_697b978f5cdf0",
+            "label": "Top Header",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_697b98520f3fa",
+            "label": "Top Header Background",
+            "name": "top_header_bg",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color for the top section of the header",
+            "required": 1,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69e8ec84cd0f0",
+            "label": "Top Bar Content",
+            "name": "top_bar_content",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Defines the layout of elements displayed in the header top bar. Choose how the Menu and CTA are arranged for desktop presentation.",
+            "required": 1,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "menu-only": "Menu Only",
+                "cta-only": "CTA Only",
+                "menu-left-cta-right": "Menu Left + CTA Right",
+                "menu-center": "Menu Centered"
+            },
+            "default_value": "menu-only",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69e8f76af73e3",
+            "label": "Top Bar Align",
+            "name": "top_bar_align",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Controls the horizontal alignment of content within the header top bar.",
+            "required": 1,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69e8ec84cd0f0",
+                        "operator": "==",
+                        "value": "menu-only"
+                    }
+                ],
+                [
+                    {
+                        "field": "field_69e8ec84cd0f0",
+                        "operator": "==",
+                        "value": "cta-only"
+                    }
+                ],
+                [
+                    {
+                        "field": "field_69e8ec84cd0f0",
+                        "operator": "==",
+                        "value": "menu-center"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "left": "Left",
+                "center": "Center",
+                "right": "Right"
+            },
+            "default_value": "right",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_top_bar_spacing_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:20px 0 10px 0;padding:10px;background:#f5f5f5;border-left:4px solid #2271b1;'>Top Bar Spacing<\/h3>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_top_bar_desktop_pad_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<strong>Desktop Padding<\/strong>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_top_bar_padding_top",
+            "label": "Top",
+            "name": "top_bar_padding_top",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "8px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_top_bar_padding_bottom",
+            "label": "Bottom",
+            "name": "top_bar_padding_bottom",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "8px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_top_bar_padding_left",
+            "label": "Left",
+            "name": "top_bar_padding_left",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "39px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_top_bar_padding_right",
+            "label": "Right",
+            "name": "top_bar_padding_right",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "39px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_69fa8894d3fa5",
+            "label": "Hide Top Header Mobile?",
+            "name": "hide_top_header_mobile",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_top_bar_mobile_pad_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_69fa8894d3fa5",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<strong>Mobile Padding<\/strong>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_top_bar_mobile_padding_top",
+            "label": "Top",
+            "name": "top_bar_mobile_padding_top",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_69fa8894d3fa5",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "6px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_top_bar_mobile_padding_bottom",
+            "label": "Bottom",
+            "name": "top_bar_mobile_padding_bottom",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_69fa8894d3fa5",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "6px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_top_bar_mobile_padding_left",
+            "label": "Left",
+            "name": "top_bar_mobile_padding_left",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_69fa8894d3fa5",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "22px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_top_bar_mobile_padding_right",
+            "label": "Right",
+            "name": "top_bar_mobile_padding_right",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_69fa8894d3fa5",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "22px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_top_bar_gap",
+            "label": "Gap Between Menu & CTA",
+            "name": "top_bar_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Space between the menu and CTA button when both are shown",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_top_bar_item_gap",
+            "label": "Menu Item Gap",
+            "name": "top_bar_item_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Horizontal space between individual top bar menu items",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_697b969a7925e",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "24px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "allow_in_bindings": 1
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "header"
+            }
+        ]
+    ],
+    "menu_order": 5,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Header settings for the ROS Theme. Configure header layout, structure, and styling",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1778026712
+}

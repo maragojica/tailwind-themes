@@ -1,0 +1,64 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "ah-green",
+					"color": "#00764D",
+					"name": "AH Green"
+				},
+				{
+					"slug": "ah-dark-green",
+					"color": "#0D4A37",
+					"name": "AH Dark Green"
+				},
+				{
+					"slug": "ah-light-green-tint",
+					"color": "#F2F8F6",
+					"name": "AH Light Green Tint"
+				},
+				{
+					"slug": "ah-dark-blue",
+					"color": "#1478A3",
+					"name": "AH Dark Blue"
+				},				
+				{
+					"slug": "ah-light-blue",
+					"color": "#57AED5",
+					"name": "AH Light Blue"
+				},
+				{
+					"slug": "ah-light-blue-tint",
+					"color": "#f3fafd",
+					"name": "AH Light Blue Tint"
+				},
+				{
+					"slug": "ah-dark-gray",
+					"color": "#6A737B",
+					"name": "AH Dark Gray"
+				},
+				{
+					"slug": "ah-midnight",
+					"color": "#002B49",
+					"name": "AH Midnight"
+				},
+				{
+					"slug": "ah-silver",
+					"color": "#D1D3D3",
+					"name": "AH Silver"
+				},
+				{
+					"slug": "ah-silver-tint",
+					"color": "#F0F1F2",
+					"name": "AH Silver Tint"
+				}				
+			]
+		},
+		"layout": {
+			"contentSize": "81.25rem",
+			"wideSize": "89.375rem" 
+		}
+	}
+}

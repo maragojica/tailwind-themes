@@ -1,0 +1,15 @@
+{
+    "name": "acf/contact",
+    "title": "Contact",
+    "description": "A internal hero section with a background image and/or video, heading, description, and buttons. The column order is reversible for flexible layout options.",
+    "category": "armada-hoffer",
+    "icon": "feedback",
+    "keywords": ["contact form", "contact section", "contact us"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "contact.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

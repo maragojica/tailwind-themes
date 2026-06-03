@@ -1,0 +1,925 @@
+{
+    "key": "group_font_families",
+    "title": "Font Families",
+    "fields": [
+        {
+            "key": "field_tab_font_setup",
+            "label": "Font Setup",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_primary_font_family",
+            "label": "Primary Font Family Name",
+            "name": "primary_font_family",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Exact font-family name used in CSS (e.g. Poppins, Inter, Roboto). Must match what you upload or the Google Fonts name exactly.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Poppins",
+            "placeholder": "Poppins",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_primary_font_fallback",
+            "label": "Primary Fallback",
+            "name": "primary_font_fallback",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "System fallback if font fails to load",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "sans-serif": "Sans Serif",
+                "serif": "Serif",
+                "monospace": "Monospace"
+            },
+            "default_value": "sans-serif",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "return_format": "value",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_secondary_font_family",
+            "label": "Secondary Font Family Name",
+            "name": "secondary_font_family",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Exact font-family name used in CSS (e.g. Inter, Literata, Merriweather).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Inter",
+            "placeholder": "Inter",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_secondary_font_fallback",
+            "label": "Secondary Fallback",
+            "name": "secondary_font_fallback",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "System fallback if font fails to load",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "sans-serif": "Sans Serif",
+                "serif": "Serif",
+                "monospace": "Monospace"
+            },
+            "default_value": "sans-serif",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "return_format": "value",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_font_loading_method",
+            "label": "Font Loading Method",
+            "name": "font_loading_method",
+            "aria-label": "",
+            "type": "radio",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "local": "📁 Local \/ Self-Hosted — Upload font files below (Best PageSpeed score)",
+                "google": "🌐 Google Fonts — Paste embed URL (adds DNS requests, may affect score)"
+            },
+            "default_value": "local",
+            "return_format": "value",
+            "allow_null": 0,
+            "other_choice": 0,
+            "save_other_choice": 0,
+            "layout": "vertical"
+        },
+        {
+            "key": "field_google_fonts_warning",
+            "label": "⚠️ Performance Warning",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_font_loading_method",
+                        "operator": "==",
+                        "value": "google"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "<div style='background:#fff3cd;border-left:4px solid #f0ad4e;padding:12px 16px;border-radius:0 4px 4px 0'><strong>⚠️ Google Fonts impact on PageSpeed<\/strong><table style='width:100%;border-collapse:collapse;font-size:13px;margin-top:10px'><thead><tr style='background:rgba(0,0,0,0.05)'><th style='padding:6px 10px;text-align:left;border:1px solid #ddd'>What happens<\/th><th style='padding:6px 10px;text-align:left;border:1px solid #ddd'>Score impact<\/th><\/tr><\/thead><tbody><tr><td style='padding:6px 10px;border:1px solid #ddd'>2 extra DNS lookups (fonts.googleapis.com + fonts.gstatic.com)<\/td><td style='padding:6px 10px;border:1px solid #ddd'>−2 to −5 pts<\/td><\/tr><tr style='background:#fafafa'><td style='padding:6px 10px;border:1px solid #ddd'>Font render-blocking if not loaded async<\/td><td style='padding:6px 10px;border:1px solid #ddd'>−5 to −15 pts LCP<\/td><\/tr><tr><td style='padding:6px 10px;border:1px solid #ddd'>FOUT (flash of unstyled text) with display=swap<\/td><td style='padding:6px 10px;border:1px solid #ddd'>CLS risk<\/td><\/tr><\/tbody><\/table><p style='margin:8px 0 0;font-size:13px'><strong>Tip:<\/strong> Switch to <em>Local \/ Self-Hosted<\/em> to eliminate all of the above and gain back those points.<\/p><\/div>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_google_fonts_url",
+            "label": "Google Fonts Embed URL",
+            "name": "google_fonts_url",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Paste the full URL from Google Fonts > Get embed code. Always include &display=swap.",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_font_loading_method",
+                        "operator": "==",
+                        "value": "google"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "placeholder": "https:\/\/fonts.googleapis.com\/css2?family=Poppins:wght@400;700&family=Inter:wght@400;800&display=swap",
+            "default_value": ""
+        },
+        {
+            "key": "field_local_fonts_info",
+            "label": "Local Fonts — Upload Instructions",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_font_loading_method",
+                        "operator": "==",
+                        "value": "local"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "<div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:12px 16px;border-radius:0 4px 4px 0'><strong>✅ Self-hosted fonts — best for PageSpeed<\/strong><br><br>Add one row per font weight\/style combination. Upload <strong>.woff2 first<\/strong> (best compression, modern browsers), then .woff as fallback. TTF\/OTF are optional for legacy support.<br><br><strong>Recommended files per weight:<\/strong> <code>.woff2<\/code> + <code>.woff<\/code><br><strong>Weight values:<\/strong> 100 Thin · 300 Light · 400 Regular · 500 Medium · 600 SemiBold · 700 Bold · 800 ExtraBold · 900 Black<\/div>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_local_fonts",
+            "label": "Font Files",
+            "name": "local_fonts",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add one row per font weight. Upload woff2 + woff for each.",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_font_loading_method",
+                        "operator": "==",
+                        "value": "local"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "button_label": "Add Font Weight",
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_lf_font_family",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_lf_font_family",
+                    "label": "Font Family",
+                    "name": "font_family",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "Which font does this file belong to?",
+                    "required": true,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "33",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "primary": "Primary Font",
+                        "secondary": "Secondary Font"
+                    },
+                    "default_value": "primary",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_local_fonts"
+                },
+                {
+                    "key": "field_lf_weight",
+                    "label": "Font Weight",
+                    "name": "font_weight",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "Numeric weight of this file",
+                    "required": true,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "33",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "100": "100 — Thin",
+                        "200": "200 — ExtraLight",
+                        "300": "300 — Light",
+                        "400": "400 — Regular",
+                        "500": "500 — Medium",
+                        "600": "600 — SemiBold",
+                        "700": "700 — Bold",
+                        "800": "800 — ExtraBold",
+                        "900": "900 — Black"
+                    },
+                    "default_value": 400,
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_local_fonts"
+                },
+                {
+                    "key": "field_lf_style",
+                    "label": "Font Style",
+                    "name": "font_style",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "33",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "normal": "Normal",
+                        "italic": "Italic",
+                        "oblique": "Oblique"
+                    },
+                    "default_value": "normal",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_local_fonts"
+                },
+                {
+                    "key": "field_lf_woff2",
+                    "label": "WOFF2 File",
+                    "name": "file_woff2",
+                    "aria-label": "",
+                    "type": "file",
+                    "instructions": "Upload the .woff2 file — used by all modern browsers. This is the most important format.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_size": "",
+                    "max_size": "",
+                    "mime_types": "woff2",
+                    "parent_repeater": "field_local_fonts"
+                },
+                {
+                    "key": "field_lf_woff",
+                    "label": "WOFF File",
+                    "name": "file_woff",
+                    "aria-label": "",
+                    "type": "file",
+                    "instructions": "Upload the .woff file — fallback for older browsers.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_size": "",
+                    "max_size": "",
+                    "mime_types": "woff",
+                    "parent_repeater": "field_local_fonts"
+                },
+                {
+                    "key": "field_lf_ttf",
+                    "label": "TTF File (optional)",
+                    "name": "file_ttf",
+                    "aria-label": "",
+                    "type": "file",
+                    "instructions": "Upload .ttf for legacy browser support. Skip if not needed.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_size": "",
+                    "max_size": "",
+                    "mime_types": "ttf",
+                    "parent_repeater": "field_local_fonts"
+                },
+                {
+                    "key": "field_lf_otf",
+                    "label": "OTF File (optional)",
+                    "name": "file_otf",
+                    "aria-label": "",
+                    "type": "file",
+                    "instructions": "Upload .otf for legacy browser support. Skip if not needed.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_size": "",
+                    "max_size": "",
+                    "mime_types": "otf",
+                    "parent_repeater": "field_local_fonts"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_font_assignments",
+            "label": "Font Assignments",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_font_assignments_info",
+            "label": "Font Assignments Info",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "<strong>Font Assignments<\/strong><br>Choose which font family (Primary or Secondary) to use for each element type on your site.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_body_text_font",
+            "label": "Body Text Font",
+            "name": "body_text_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for paragraphs and body text",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "33.33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "primary",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "return_format": "value",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_headings_font",
+            "label": "Headings Font (H1–H6)",
+            "name": "headings_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for all headings",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "33.33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "secondary",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "return_format": "value",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_h1_font_override",
+            "label": "H1 Font Override",
+            "name": "h1_font_override",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Use different font for H1 only (optional)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "default": "Use Headings Font",
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "default",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_6995ee4139b1e",
+            "label": "Eyebrow Font",
+            "name": "eyebrow_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for eyebrow \/ subheadline text",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33.33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_6995eeae39b1f",
+            "label": "Breadcrumbs Font",
+            "name": "breadcrumbs_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for breadcrumb text",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33.33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_buttons_font",
+            "label": "Buttons Font",
+            "name": "buttons_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for button text",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "33.33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "primary",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "return_format": "value",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_navigation_font",
+            "label": "Header Navigation Font",
+            "name": "navigation_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for menu items",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69f0d018b6a09",
+            "label": "Top Bar Navigation Font",
+            "name": "top_bar_navigation_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for top bar menu items",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69bab62b511e2",
+            "label": "Footer Navigation Items Font",
+            "name": "navigation_footer_items_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for menu items",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69bab650511e3",
+            "label": "Footer Navigation Label Font",
+            "name": "navigation_footer_label_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for menu items",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69baba34504b5",
+            "label": "Footer Contact Text Font",
+            "name": "footer_contact_text_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for menu items",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_6995f3ddc5279",
+            "label": "Search Font",
+            "name": "search_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for search input text",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69b03fed39c4d",
+            "label": "FAQ Title Font",
+            "name": "faq_title_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for FAQ title",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "secondary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69b040b839c4e",
+            "label": "FAQ Text Font",
+            "name": "faq_text_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for FAQ title",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "secondary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69d3e28d61870",
+            "label": "Counter Title Font",
+            "name": "counter_title_font",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Font for FAQ title",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary Font",
+                "secondary": "Secondary Font"
+            },
+            "default_value": "secondary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "font-families"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Font family management and assignments.",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1777390000
+}

@@ -1,0 +1,3088 @@
+{
+    "key": "group_footer_configuration",
+    "title": "Theme Footer Settings",
+    "fields": [
+        {
+            "key": "field_footer_layout_select",
+            "label": "Footer Layout",
+            "name": "footer_layout",
+            "aria-label": "",
+            "type": "radio",
+            "instructions": "Select your footer layout style",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "logo-left": "Logo Left  – Contact | Menus | Extras",
+                "logo-center": "Logo Center – Menus Left & Right | Contact Below"
+            },
+            "default_value": "logo-left",
+            "return_format": "value",
+            "allow_null": 0,
+            "other_choice": 0,
+            "allow_in_bindings": 1,
+            "layout": "vertical",
+            "save_other_choice": 0
+        },
+        {
+            "key": "field_69b9680ed1b59",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_layout_select",
+                        "operator": "==",
+                        "value": "logo-left"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<div style='background:#f9f9f9;padding:15px;border-radius:8px;margin:15px 0;'>\r\n  <strong style='display:block;margin-bottom:10px;'>Layout Preview:<\/strong>\r\n  <img src='\/wp-content\/themes\/ros-custom-theme\/theme\/template-parts\/layout\/footers-parts\/footer-layouts-img\/footer-part-1.png' \r\n       alt='Header Layout 1 Preview'\r\n       style='width:100%;max-width:800px;height:auto;border:1px solid #ddd;border-radius:4px;'>\r\n<\/div>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69b96852d1b5a",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_layout_select",
+                        "operator": "==",
+                        "value": "logo-center"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<div style='background:#f9f9f9;padding:15px;border-radius:8px;margin:15px 0;'>\r\n  <strong style='display:block;margin-bottom:10px;'>Layout Preview:<\/strong>\r\n  <img src='\/wp-content\/themes\/ros-custom-theme\/theme\/template-parts\/layout\/footers-parts\/footer-layouts-img\/footer-part-2.png' \r\n       alt='Header Layout 1 Preview'\r\n       style='width:100%;max-width:800px;height:auto;border:1px solid #ddd;border-radius:4px;'>\r\n<\/div>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_footer_tab_structure",
+            "label": "Structure & Display",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_footer_container_type",
+            "label": "Container Type",
+            "name": "footer_container_type",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Content width behavior",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "container": "Boxed",
+                "w-full": "Full Width"
+            },
+            "default_value": "container",
+            "return_format": "value",
+            "layout": "horizontal",
+            "allow_null": 0
+        },
+        {
+            "key": "field_footer_columns_align",
+            "label": "Columns Vertical Alignment",
+            "name": "footer_columns_align",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Vertical alignment of footer columns",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "items-start": "Top",
+                "items-center": "Center",
+                "items-end": "Bottom"
+            },
+            "default_value": "items-start",
+            "return_format": "value",
+            "layout": "horizontal",
+            "allow_null": 0
+        },
+        {
+            "key": "field_69b979e808272",
+            "label": "Columns Horizontal Alignment",
+            "name": "footer_columns_justify",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Horizontal alignment of footer columns",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "start": "Left",
+                "between": "Space Between",
+                "end": "Right"
+            },
+            "default_value": "between",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_69bc2408a449a",
+            "label": "Brand Column Size",
+            "name": "footer_brand_col_size",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "How wide the brand (logo) column is relative to menu columns.",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "equal": "Equal (same as menus)",
+                "auto": "Auto (content width)"
+            },
+            "default_value": "auto",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_69bc287c552e5",
+            "label": "Brand Column Content Align",
+            "name": "footer_brand_content_align",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Horizontal alignment of content inside the brand column",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "start": "Left",
+                "center": "Center",
+                "end": "Right"
+            },
+            "default_value": "start",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_69bc2909552e6",
+            "label": "Brand Column Vertical Align",
+            "name": "footer_brand_vertical_align",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Vertical distribution of content inside the brand column",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "start": "Top",
+                "center": "Center",
+                "space-between": "Space Between"
+            },
+            "default_value": "start",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_69bd667a599b9",
+            "label": "Contact Items Alignment",
+            "name": "footer_contact_items_align",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Horizontal alignment of each contact row (icon + text)",
+            "required": 1,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_contact",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "start": "Left",
+                "center": "Center",
+                "end": "Right"
+            },
+            "default_value": "start",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_footer_text_align",
+            "label": "Mobile Text Align",
+            "name": "footer_mobile_text_align",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Text alignment on mobile",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "left": "Left",
+                "center": "Center",
+                "right": "Right"
+            },
+            "default_value": "center",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_footer_show_contact",
+            "label": "Show Contact Info",
+            "name": "footer_show_contact",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Display contact info block",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_footer_show_social",
+            "label": "Show Social Icons",
+            "name": "footer_show_social",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Display social icons",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_footer_show_cta",
+            "label": "Show CTA Buttons",
+            "name": "footer_show_cta",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Display CTA button(s) in the footer (appears in brand column)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_69bc1c7bbdac3",
+            "label": "CTA Buttons Position",
+            "name": "cta_buttons_position",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Where to show CTA buttons.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "below-logo": "Below Logo",
+                "below-contact": "Below Contact",
+                "own-column": "Own Column (Right)"
+            },
+            "default_value": "below-logo",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_69bd75f26c154",
+            "label": "Social Icons Alignment (inline positions)",
+            "name": "footer_social_inline_align",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Controls the alignment of social icons.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_social",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "left": "Left",
+                "center": "Center",
+                "right": "Right"
+            },
+            "default_value": "left",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_footer_social_position",
+            "label": "Social Icons Position",
+            "name": "footer_social_position",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Controls the position of social icons.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_social",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "below-logo": "Below Logo",
+                "bottom-bar": "Bottom Bar",
+                "below-contact": "Below Contact"
+            },
+            "default_value": "bottom-bar",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_69bc175fa8dd7",
+            "label": "Contact Info Position",
+            "name": "contact_info_position_left_logo",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Where to position of contact info.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_contact",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "below-logo": "Below Logo",
+                "right": "Right-Aligned",
+                "center": "Center-Aligned"
+            },
+            "default_value": "below-logo",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_69bd6e168d5e9",
+            "label": "Menus Position",
+            "name": "footer_center_menus_position",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Left: all menus on the left side, content on the right. <br>\r\nRight: all menus on the right side, content on the left.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_layout_select",
+                        "operator": "==",
+                        "value": "logo-center"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "left": "Menus Left",
+                "right": "Menus Right"
+            },
+            "default_value": "left",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_footer_tab_branding",
+            "label": "Logo",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_footer_logo_max_width",
+            "label": "Logo Max Width (px)",
+            "name": "footer_logo_max_width",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Max width in pixels (leave blank for auto)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 200,
+            "min": 40,
+            "max": 600,
+            "step": 1,
+            "append": "px",
+            "placeholder": "",
+            "prepend": ""
+        },
+        {
+            "key": "field_footer_logo_max_height",
+            "label": "Logo Max Height (px)",
+            "name": "footer_logo_max_height",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Max height in pixels (leave blank for auto)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 60,
+            "min": 20,
+            "max": 300,
+            "step": 1,
+            "append": "px",
+            "placeholder": "",
+            "prepend": ""
+        },
+        {
+            "key": "field_footer_tab_menus",
+            "label": "Footer Menus",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_footer_menu_columns",
+            "label": "Number of Menu Columns",
+            "name": "footer_menu_columns",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "How many nav columns to show",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5"
+            },
+            "default_value": 3,
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_footer_title_menu_1",
+            "label": "Menu 1 Title",
+            "name": "footer_title_menu_1",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "e.g. About Us",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_menu_1",
+            "label": "Menu 1",
+            "name": "footer_menu_1",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "5": "Footer Menu 1",
+                "7": "Footer Menu 2",
+                "8": "Footer Menu 3",
+                "9": "Footer Menu 4",
+                "10": "Footer Menu 5"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_title_menu_2",
+            "label": "Menu 2 Title",
+            "name": "footer_title_menu_2",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "e.g. Services",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_menu_2",
+            "label": "Menu 2",
+            "name": "footer_menu_2",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "5": "Footer Menu 1",
+                "7": "Footer Menu 2",
+                "8": "Footer Menu 3",
+                "9": "Footer Menu 4",
+                "10": "Footer Menu 5"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_title_menu_3",
+            "label": "Menu 3 Title",
+            "name": "footer_title_menu_3",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "!=",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "!=",
+                        "value": "2"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "e.g. Resources",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_menu_3",
+            "label": "Menu 3",
+            "name": "footer_menu_3",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "!=",
+                        "value": "1"
+                    },
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "!=",
+                        "value": "2"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "5": "Footer Menu 1",
+                "7": "Footer Menu 2",
+                "8": "Footer Menu 3",
+                "9": "Footer Menu 4",
+                "10": "Footer Menu 5"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_title_menu_4",
+            "label": "Menu 4 Title",
+            "name": "footer_title_menu_4",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "==",
+                        "value": "4"
+                    }
+                ],
+                [
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "==",
+                        "value": "5"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "e.g. Legal",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_menu_4",
+            "label": "Menu 4",
+            "name": "footer_menu_4",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "==",
+                        "value": "4"
+                    }
+                ],
+                [
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "==",
+                        "value": "5"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "5": "Footer Menu 1",
+                "7": "Footer Menu 2",
+                "8": "Footer Menu 3",
+                "9": "Footer Menu 4",
+                "10": "Footer Menu 5"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_title_menu_5",
+            "label": "Menu 5 Title",
+            "name": "footer_title_menu_5",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "==",
+                        "value": "5"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "e.g. Connect",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_menu_5",
+            "label": "Menu 5",
+            "name": "footer_menu_5",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_columns",
+                        "operator": "==",
+                        "value": "5"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "5": "Footer Menu 1",
+                "7": "Footer Menu 2",
+                "8": "Footer Menu 3",
+                "9": "Footer Menu 4",
+                "10": "Footer Menu 5"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_tab_contact",
+            "label": "Contact Info",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_footer_contact",
+            "label": "Contact Items",
+            "name": "footer_contact",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add contact info rows (address, phone, hours, etc.)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "button_label": "Add Contact Item",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_footer_contact_icon",
+                    "label": "Icon Image",
+                    "name": "icon",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "15",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "mime_types": "",
+                    "preview_size": "thumbnail",
+                    "parent_repeater": "field_footer_contact",
+                    "min_width": 0,
+                    "min_height": 0,
+                    "min_size": 0,
+                    "max_width": 0,
+                    "max_height": 0,
+                    "max_size": 0
+                },
+                {
+                    "key": "field_footer_contact_svg",
+                    "label": "SVG Code (override)",
+                    "name": "icon_svg",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "Inline SVG. Must include aria-hidden=\"true\" focusable=\"false\".",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "25",
+                        "class": "",
+                        "id": ""
+                    },
+                    "rows": 3,
+                    "new_lines": "",
+                    "parent_repeater": "field_footer_contact",
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": ""
+                },
+                {
+                    "key": "field_footer_contact_title",
+                    "label": "Label",
+                    "name": "title_contact",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. Office Hours",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "20",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "parent_repeater": "field_footer_contact",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_footer_contact_text",
+                    "label": "Text \/ HTML",
+                    "name": "text_contact",
+                    "aria-label": "",
+                    "type": "wysiwyg",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "40",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0,
+                    "parent_repeater": "field_footer_contact"
+                }
+            ]
+        },
+        {
+            "key": "field_footer_tab_social",
+            "label": "Social Networks",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_social",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_6a1d94eb70eb7",
+            "label": "Social Source",
+            "name": "social_source",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "If 'Global' is selected, the social network settings from Theme Settings → Social Networks will be used.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_social",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "global": "Global",
+                "custom": "Custom"
+            },
+            "default_value": "global",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_footer_social_networks",
+            "label": "Social Networks",
+            "name": "social_networks",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add social icons. SVG must include aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\".",
+            "required": 1,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_6a1d94eb70eb7",
+                        "operator": "==",
+                        "value": "custom"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add Social Network",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_footer_social_svg",
+                    "label": "SVG Code",
+                    "name": "svg_code_social",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "40",
+                        "class": "",
+                        "id": ""
+                    },
+                    "rows": 3,
+                    "new_lines": "",
+                    "parent_repeater": "field_footer_social_networks",
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": ""
+                },
+                {
+                    "key": "field_footer_social_img",
+                    "label": "Icon Image (fallback)",
+                    "name": "icon_image",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "20",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "mime_types": "",
+                    "preview_size": "thumbnail",
+                    "parent_repeater": "field_footer_social_networks",
+                    "min_width": 0,
+                    "min_height": 0,
+                    "min_size": 0,
+                    "max_width": 0,
+                    "max_height": 0,
+                    "max_size": 0
+                },
+                {
+                    "key": "field_footer_social_url",
+                    "label": "URL",
+                    "name": "url",
+                    "aria-label": "",
+                    "type": "link",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "40",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "parent_repeater": "field_footer_social_networks"
+                }
+            ]
+        },
+        {
+            "key": "field_footer_tab_bottombar",
+            "label": "Bottom Bar",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_footer_copy",
+            "label": "Copyright Text",
+            "name": "footer_copy",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Text after year and site name.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "| All Rights Reserved",
+            "placeholder": "| All Rights Reserved | Privacy Policy",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_bottom_menu_enabled",
+            "label": "Show Bottom Bar Menu",
+            "name": "footer_show_bottom_menu",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Small nav in the bottom bar (Privacy Policy, Terms, etc.)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_footer_bottom_menu",
+            "label": "Bottom Bar Menu",
+            "name": "footer_bottom_menu",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_bottom_menu_enabled",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "75",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "11": "Footer Bottom"
+            },
+            "default_value": 11,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_bottom_layout",
+            "label": "Bottom Bar Layout",
+            "name": "footer_bottom_layout",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Arrangement of social \/ copyright in the bottom bar",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "social-right": "Social Right · Copyright Left",
+                "social-left": "Social Left · Copyright Right",
+                "social-center": "Social Center · Copyright Below",
+                "stacked": "Social Center · Copyright Above"
+            },
+            "default_value": "social-right",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_footer_tab_styles",
+            "label": "Styles & Spacing",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_footer_spacing_desk_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 10px 0;padding:10px;background:#f5f5f5;'>Desktop Padding (≥1024px)<\/h3>\r\nControls the spacing inside the footer on desktop screens (1024px and above).",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_footer_padding_top_desktop",
+            "label": "Top",
+            "name": "footer_padding_top_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "60px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_padding_bottom_desktop",
+            "label": "Bottom",
+            "name": "footer_padding_bottom_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "60px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_padding_left_desktop",
+            "label": "Left",
+            "name": "footer_padding_left_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_padding_right_desktop",
+            "label": "Right",
+            "name": "footer_padding_right_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_spacing_mob_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:20px 0 10px 0;padding:10px;background:#f5f5f5;'>Mobile Padding (&lt;1024px)<\/h3>\r\nControls the spacing inside the footer on mobile screens (1024px and above).",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_footer_padding_top_mobile",
+            "label": "Top",
+            "name": "footer_padding_top_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_padding_bottom_mobile",
+            "label": "Bottom",
+            "name": "footer_padding_bottom_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_padding_left_mobile",
+            "label": "Left",
+            "name": "footer_padding_left_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "24px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_padding_right_mobile",
+            "label": "Right",
+            "name": "footer_padding_right_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "24px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_spacing_other_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:20px 0 10px 0;padding:10px;background:#f5f5f5;'>Other Spacings and Sizes<\/h3>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_footer_columns_gap",
+            "label": "Columns Gap – Desktop",
+            "name": "footer_columns_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_columns_gap_mobile",
+            "label": "Columns Gap – Mobile",
+            "name": "footer_columns_gap_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "32px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69bac525b1ac8",
+            "label": "Logo Bottom Space",
+            "name": "logo_footer_bottom_space",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "27px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69bac8b14b74a",
+            "label": "Contact Box Bottom Space",
+            "name": "contact_footer_bottom_space",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69bc15636f5ad",
+            "label": "CTA Top Space",
+            "name": "cta_footer_top_space",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "24px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69bc14ec6f5ac",
+            "label": "CTA Bottom Space",
+            "name": "cta_footer_bottom_space",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69bacd6d3f31c",
+            "label": "Contact Items Gap",
+            "name": "contact_items_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "23px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_menu_items_gap",
+            "label": "Menu Items Gap",
+            "name": "footer_menu_items_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "14px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_bottom_bar_padding",
+            "label": "Bottom Bar Padding",
+            "name": "footer_bottom_bar_padding",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "24px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_social_icon_size",
+            "label": "Social Icon Size (px)",
+            "name": "footer_social_icon_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 20,
+            "min": 12,
+            "max": 60,
+            "step": 1,
+            "append": "px",
+            "placeholder": "",
+            "prepend": ""
+        },
+        {
+            "key": "field_footer_social_icons_gap",
+            "label": "Social Icons Gap",
+            "name": "footer_social_icons_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69bc0ae8cf4cf",
+            "label": "Contact Icon Size (px)",
+            "name": "footer_contact_icon_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 16,
+            "min": 12,
+            "max": 60,
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bc0b12cf4d0",
+            "label": "Contact Icons Gap",
+            "name": "footer_contact_icons_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "16px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_show_divider",
+            "label": "Show Body \/ Bottom Divider",
+            "name": "footer_show_divider",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_69bd5c2338ca9",
+            "label": "Bottom Divider Height",
+            "name": "footer_divider_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_divider",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69bd5ed238caa",
+            "label": "Bottom Divider Top Space",
+            "name": "footer_divider_top_space",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_divider",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_footer_tab_colors",
+            "label": "Footer Colors",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_footer_colors_bg_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Footer Background Colors<\/h3>",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_footer_bg_color",
+            "label": "Footer Body Background",
+            "name": "footer_bg_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Main footer body background color",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_bottom_bar_bg",
+            "label": "Bottom Bar Background",
+            "name": "footer_bottom_bar_bg",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Bottom bar (copyright row) background",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-footer": "Same as Footer",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "same-as-footer",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_divider_color",
+            "label": "Divider Color",
+            "name": "footer_divider_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Horizontal rule between body and bottom bar",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_divider",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark",
+                "transparent": "None (no divider)"
+            },
+            "default_value": "secondary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_colors_menu_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 12px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Menu Link Colors<\/h4>",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_footer_menu_text_color",
+            "label": "Menu Text Color",
+            "name": "footer_menu_text_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Default nav link color",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_menu_hover_color",
+            "label": "Menu Hover Color",
+            "name": "footer_menu_hover_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Nav link hover color",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-text": "Same as Text",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_menu_active_color",
+            "label": "Menu Active Color",
+            "name": "footer_menu_active_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color for current-page nav link",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-hover": "Same as Hover",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "same-as-hover",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_colors_menu_title_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 12px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Menu Column Title Colors<\/h4>",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_footer_menu_title_color",
+            "label": "Column Title Color",
+            "name": "footer_menu_title_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color for the nav column headings",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_colors_contact_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 12px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Contact Info Colors<\/h4>",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_footer_contact_text_color",
+            "label": "Contact Text Color",
+            "name": "footer_contact_text_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Default text color for contact info",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_contact",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_contact_label_color",
+            "label": "Contact Label Color",
+            "name": "footer_contact_label_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color for the small label above contact text (e.g. 'Office Hours')",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_contact",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-text": "Same as Text",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_contact_link_color",
+            "label": "Contact Link Hover Color",
+            "name": "footer_contact_link_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Hover color for links inside contact text",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_contact",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-menu-hover": "Same as Menu Hover",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "same-as-menu-hover",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_colors_social_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 12px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Social Icon Colors<\/h4>",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_footer_social_icon_color",
+            "label": "Social Icon Color",
+            "name": "footer_social_icon_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Fill color for social SVG icons (uses currentColor)",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_social",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_social_icon_hover_color",
+            "label": "Social Icon Hover Color",
+            "name": "footer_social_icon_hover_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Fill color on hover",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_social",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-default": "Same as Default",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_colors_bottombar_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 12px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Bottom Bar Colors<\/h4>",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_footer_copyright_color",
+            "label": "Copyright Text Color",
+            "name": "footer_copyright_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color of the copyright text in the bottom bar",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_bottom_menu_color",
+            "label": "Bottom Bar Menu Color",
+            "name": "footer_bottom_menu_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color for links in the bottom bar nav",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-copyright": "Same as Copyright",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "same-as-copyright",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_bottom_menu_hover_color",
+            "label": "Bottom Bar Menu Hover Color",
+            "name": "footer_bottom_menu_hover_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Hover color for links in the bottom bar nav",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "same-as-menu-hover": "Same as Footer Menu Hover",
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "same-as-menu-hover",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_tab_cta",
+            "label": "CTA Buttons",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_footer_buttons",
+            "label": "Footer Buttons",
+            "name": "footer_buttons",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add CTA buttons to display in the footer brand column.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "button_label": "Add Button",
+            "min": 0,
+            "max": 3,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_footer_btn_link",
+                    "label": "Button",
+                    "name": "button",
+                    "aria-label": "",
+                    "type": "link",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "allow_in_bindings": 1,
+                    "parent_repeater": "field_footer_buttons"
+                },
+                {
+                    "key": "field_footer_btn_style",
+                    "label": "Button Style",
+                    "name": "button_style",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "btn_fill_primary": "Primary Fill",
+                        "btn_outline_primary": "Primary Outline",
+                        "btn_fill_secondary": "Secondary Fill",
+                        "btn_outline_secondary": "Secondary Outline"
+                    },
+                    "default_value": "btn_fill_primary",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "allow_in_bindings": 1,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_footer_buttons"
+                },
+                {
+                    "key": "field_footer_btn_size",
+                    "label": "Button Size",
+                    "name": "button_size",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "small": "Small",
+                        "medium": "Medium",
+                        "large": "Large"
+                    },
+                    "default_value": "medium",
+                    "return_format": "value",
+                    "allow_in_bindings": 1,
+                    "ui": 1,
+                    "parent_repeater": "field_footer_buttons",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0
+                },
+                {
+                    "key": "field_footer_btn_action",
+                    "label": "Button Action",
+                    "name": "button_action",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "default": "Default",
+                        "is_external": "External",
+                        "is_download": "Download",
+                        "is_email": "Email",
+                        "custom": "Custom"
+                    },
+                    "default_value": "default",
+                    "return_format": "value",
+                    "allow_in_bindings": 1,
+                    "ui": 1,
+                    "parent_repeater": "field_footer_buttons",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0
+                },
+                {
+                    "key": "field_footer_btn_icon_svg",
+                    "label": "Icon SVG",
+                    "name": "icon_svg",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "Upload SVG icon only (18×18px). Must include aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\".",
+                    "required": 0,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_footer_btn_action",
+                                "operator": "==",
+                                "value": "custom"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_width": 18,
+                    "max_width": 18,
+                    "mime_types": "svg",
+                    "allow_in_bindings": 1,
+                    "preview_size": "thumbnail",
+                    "parent_repeater": "field_footer_buttons",
+                    "min_height": 0,
+                    "min_size": 0,
+                    "max_height": 0,
+                    "max_size": 0
+                },
+                {
+                    "key": "field_footer_btn_icon_align",
+                    "label": "Icon Align",
+                    "name": "icon_align",
+                    "aria-label": "",
+                    "type": "button_group",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_footer_btn_action",
+                                "operator": "!=",
+                                "value": "default"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "left": "Left",
+                        "right": "Right"
+                    },
+                    "default_value": "right",
+                    "return_format": "value",
+                    "allow_in_bindings": 1,
+                    "layout": "horizontal",
+                    "parent_repeater": "field_footer_buttons",
+                    "allow_null": 0
+                }
+            ]
+        },
+        {
+            "key": "field_footer_buttons_align",
+            "label": "Buttons Alignment",
+            "name": "footer_buttons_align",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "How to align the CTA buttons within the brand column",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_show_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "start": "Left",
+                "center": "Center",
+                "end": "Right"
+            },
+            "default_value": "start",
+            "return_format": "value",
+            "layout": "horizontal",
+            "allow_null": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "footer"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Footer settings — layout, menus, contact, social, colors, CTA buttons, spacing.",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1780324329
+}

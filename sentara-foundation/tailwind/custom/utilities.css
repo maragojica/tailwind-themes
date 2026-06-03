@@ -1,0 +1,177 @@
+/**
+ * Custom styles to immediately follow Tailwind’s `utilities` layer
+ *
+ * Add your own utility classes to this theme. Complex utility classes should
+ * be added using Tailwind’s plugin system:
+ *
+ * https://tailwindcss.com/docs/adding-custom-styles#adding-custom-utilities
+ */
+
+ @layer utilities {
+  /* Text color utilities - Base colors */
+  .text-background {
+    color: var(--wp--preset--color--background) !important;
+  }
+  .text-foreground {
+    color: var(--wp--preset--color--foreground) !important;
+  }
+  .text-foreground-light {
+    color: var(--wp--preset--color--foreground-light) !important;
+  }
+  .text-foreground-dark {
+    color: var(--wp--preset--color--foreground-dark) !important;
+  }
+  .text-primary {
+    color: var(--wp--preset--color--primary) !important;
+  }
+  .text-primary-light {
+    color: var(--wp--preset--color--primary-light) !important;
+  }
+  .text-primary-dark {
+    color: var(--wp--preset--color--primary-dark) !important;
+  }
+  .text-secondary {
+    color: var(--wp--preset--color--secondary) !important;
+  }
+  .text-tertiary {
+    color: var(--wp--preset--color--tertiary) !important;
+  }
+  .text-quaternary {
+    color: var(--wp--preset--color--quaternary) !important;
+  }
+  .text-quaternary-light {
+    color: var(--wp--preset--color--quaternary-light) !important;
+  }
+  .text-quaternary-medium {
+    color: var(--wp--preset--color--quaternary-medium) !important;
+  }
+  .text-quaternary-dark {
+    color: var(--wp--preset--color--quaternary-dark) !important;
+  }
+  .text-quinternary {
+    color: var(--wp--preset--color--quinternary) !important;
+  }
+  .text-quinternary-light {
+    color: var(--wp--preset--color--quinternary-light) !important;
+  }
+  .text-quinternary-dark {
+    color: var(--wp--preset--color--quinternary-dark) !important;
+  }
+  .text-accent {
+    color: var(--wp--preset--color--accent) !important;
+  }
+
+  /* Background color utilities */
+  .bg-background {
+    background-color: var(--wp--preset--color--background) !important;
+  }
+  .bg-foreground {
+    background-color: var(--wp--preset--color--foreground) !important;
+  }
+  .bg-foreground-light {
+    background-color: var(--wp--preset--color--foreground-light) !important;
+  }
+  .bg-foreground-dark {
+    background-color: var(--wp--preset--color--foreground-dark) !important;
+  }
+  .bg-primary {
+    background-color: var(--wp--preset--color--primary) !important;
+  }
+  .bg-primary-light {
+    background-color: var(--wp--preset--color--primary-light) !important;
+  }
+  .bg-primary-dark {
+    background-color: var(--wp--preset--color--primary-dark) !important;
+  }
+  .bg-secondary {
+    background-color: var(--wp--preset--color--secondary) !important;
+  }
+  .bg-tertiary {
+    background-color: var(--wp--preset--color--tertiary) !important;
+  }
+  .bg-quaternary {
+    background-color: var(--wp--preset--color--quaternary) !important;
+  }
+  .bg-quaternary-light {
+    background-color: var(--wp--preset--color--quaternary-light) !important;
+  }
+  .bg-quaternary-medium {
+    background-color: var(--wp--preset--color--quaternary-medium) !important;
+  }
+  .bg-quaternary-dark {
+    background-color: var(--wp--preset--color--quaternary-dark) !important;
+  }
+  .bg-quinternary {
+    background-color: var(--wp--preset--color--quinternary) !important;
+  }
+  .bg-quinternary-light {
+    background-color: var(--wp--preset--color--quinternary-light) !important;
+  }
+  .bg-quinternary-medium {
+    background-color: var(--wp--preset--color--quinternary-medium) !important;
+  }
+  .bg-quinternary-dark {
+    background-color: var(--wp--preset--color--quinternary-dark) !important;
+  }
+  .bg-accent {
+    background-color: var(--wp--preset--color--accent) !important;
+  }
+
+  /* Border color utilities */
+  .border-background {
+    border-color: var(--wp--preset--color--background) !important;
+  }
+  .border-foreground {
+    border-color: var(--wp--preset--color--foreground) !important;
+  }
+  .border-foreground-light {
+    border-color: var(--wp--preset--color--foreground-light) !important;
+  }
+  .border-foreground-dark {
+    border-color: var(--wp--preset--color--foreground-dark) !important;
+  }
+  .border-primary {
+    border-color: var(--wp--preset--color--primary) !important;
+  }
+  .border-primary-light {
+    border-color: var(--wp--preset--color--primary-light) !important;
+  }
+  .border-primary-dark {
+    border-color: var(--wp--preset--color--primary-dark) !important;
+  }
+  .border-secondary {
+    border-color: var(--wp--preset--color--secondary) !important;
+  }
+  .border-tertiary {
+    border-color: var(--wp--preset--color--tertiary) !important;
+  }
+  .border-quaternary {
+    border-color: var(--wp--preset--color--quaternary) !important;
+  }
+  .border-quaternary-light {
+    border-color: var(--wp--preset--color--quaternary-light) !important;
+  }
+  .border-quaternary-medium {
+    border-color: var(--wp--preset--color--quaternary-medium) !important;
+  }
+  .border-quaternary-dark {
+    border-color: var(--wp--preset--color--quaternary-dark) !important;
+  }
+  .border-quinternary {
+    border-color: var(--wp--preset--color--quinternary) !important;
+  }
+  .border-quinternary-light {
+    border-color: var(--wp--preset--color--quinternary-light) !important;
+  }
+  .border-quinternary-dark {
+    border-color: var(--wp--preset--color--quinternary-dark) !important;
+  }
+  .border-accent {
+    border-color: var(--wp--preset--color--accent) !important;
+  }
+
+  /* Custom Shadows */
+  .shadow-custom-menu {
+    box-shadow: 0 20px 25px -5px rgba(16, 24, 40, 0.10), 0 8px 10px -6px rgba(16, 24, 40, 0.10);
+  }
+}

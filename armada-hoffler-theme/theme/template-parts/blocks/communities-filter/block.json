@@ -1,0 +1,15 @@
+{
+    "name": "acf/communities-filter",
+    "title": "Communities Filter",
+    "description": "A communities filter section with a load more.",
+    "category": "lazarus-design-team",
+    "icon": "filter",
+    "keywords": ["communities", "filters communities", "communities list"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "communities-filter.php"
+    },
+    "supports": {
+        "anchor": true
+    }  
+}

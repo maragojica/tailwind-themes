@@ -1,0 +1,19 @@
+{
+    "name": "acf/team",
+    "title": "Team",
+    "description": "A team section with member profiles, roles, and social links.",
+    "category": "ROS Blocks",
+    "icon": "groups",
+    "keywords": ["team", "members", "profiles"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "team.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },   
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3 
+}

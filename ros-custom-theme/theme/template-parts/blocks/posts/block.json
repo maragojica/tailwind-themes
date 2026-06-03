@@ -1,0 +1,19 @@
+{
+    "name": "acf/posts",
+    "title": "Posts",
+    "description": "A posts content block that supports image and title.",
+    "category": "ROS Blocks",
+    "icon": "welcome-write-blog",
+    "keywords": ["content posts", "list posts", "media posts and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "posts.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },    
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3 
+}

@@ -1,0 +1,15 @@
+{
+    "name": "acf/infoctatwocol",
+    "title": "Info CTA Two Col",
+    "description": "A call to action section with a background image, heading, description, and buttons.",
+    "category": "armada-hoffer",
+    "icon": "feedback",
+    "keywords": ["info", "info cta two col", "call to action info"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "info-cta-two-col.php"
+    },
+    "supports": {
+        "anchor": true
+    }  
+}

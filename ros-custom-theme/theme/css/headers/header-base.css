@@ -1,0 +1,656 @@
+/*--------------------------------------------------------------
+# Header Base Styles with Dynamic Colors
+# File: css/headers/header-base.css
+# Uses CSS variables from ACF color settings
+--------------------------------------------------------------*/
+/* Apply Header Background */
+.site-header {
+	background-color: var(--header-bg);
+}
+
+/* Apply Scrolled Background */
+.site-header.header-scrolled,
+.site-header.header-scrolled-top {
+	background-color: var(--header-scrolled-bg);
+}
+
+/* Desktop Menu Text Colors */
+.site-navigation a {
+	color: var(--menu-text-color);
+}
+
+.site-navigation a:hover {
+	color: var(--menu-hover-color);
+}
+
+.site-navigation a:focus {
+	color: var(--menu-focus-color);
+}
+
+.site-navigation li.current-menu-item > a,
+.site-navigation li.current-menu-ancestor > a {
+	color: var(--menu-active-color);
+}
+
+/* Menu Underline */
+.site-navigation > ul > li > a::before {
+	background-color: var(--menu-underline-color);
+}
+
+/* Submenu Colors */
+.site-navigation .sub-menu {
+	background-color: var(--submenu-bg);
+}
+
+.site-navigation .sub-menu a {
+	color: var(--submenu-text-color);
+}
+
+.site-navigation .sub-menu a:hover,
+.site-navigation .sub-menu a:focus {
+	color: var(--submenu-hover-text);
+	background-color: var(--submenu-hover-bg);
+}
+.site-header .sub-menu li > a::before {
+	background-color: var(--submenu-line-color);
+}
+.main-header,
+.mobile-wrap {
+	padding-top: var(--header-padding-top-mobile);
+	padding-bottom: var(--header-padding-bottom-mobile);
+	padding-left: var(--header-padding-left-mobile);
+	padding-right: var(--header-padding-right-mobile);
+}
+.mobile-menu > div,
+	.mobile-menu > nav {          
+	padding-left: var(--header-padding-left-mobile);
+	padding-right: var(--header-padding-right-mobile);
+}
+/* Mobile Menu Colors */
+#mobile-menu {
+	background-color: var(--mobile-menu-bg);
+}
+
+#mobile-menu .site-navigation a {
+	color: var(--mobile-menu-text);
+}
+
+#mobile-menu .site-navigation li.current-menu-item > a,
+#mobile-menu .site-navigation li.current-menu-ancestor > a {
+	color: var(--mobile-menu-active);
+}
+
+#mobile-menu .flex.justify-between {
+	border-bottom-color: var(--mobile-menu-border);
+}
+
+/* Mobile Menu Icons */
+#mobile-menu-toggle,
+#mobile-menu-close {
+	color: var(--mobile-icon-color);
+}
+
+#mobile-menu-toggle svg path,
+#mobile-menu-close svg path {
+	fill: var(--mobile-icon-color);
+}
+#mobile-menu li.menu-open ul.sub-menu{
+	background-color: var(--mobile-menu-submenu-bg);
+}
+/* Site Header Container */
+.site-header {	
+	width: 100%;
+	z-index: 100;
+	transition: transform 0.2s linear, background-color 0.3s ease;
+	/* Background set by CSS variable: --header-bg */
+}
+.site-header .container{
+	padding-inline: 0 !important;
+  }
+/* Header scrolled states */
+.site-header.header-scrolled.with-shadow {
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+	
+	/* Background set by CSS variable: --header-scrolled-bg */
+}
+.site-header.header-scrolled.hide-on-scroll-down{
+	transform: translateY(-100%);
+}
+.site-header.header-scrolled.always-visible{
+	transform: translateY(0);
+}
+.site-header.header-scrolled-top.with-shadow{
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+.site-header.header-scrolled-top {	
+	transform: translateY(0);
+	/* Background set by CSS variable: --header-scrolled-bg */
+}
+
+/* Main header wrapper */
+.main-header {
+	display: flex;
+	align-items: center;
+	width: 100%;
+	transition: all 0.3s ease-in-out;
+}
+
+/* Logo */
+.site-logo {
+	display: flex;
+	align-items: center;
+	transition: all 0.3s ease-in-out;
+}
+
+.site-logo img,
+.site-logo svg {
+	object-fit: contain;
+}
+
+@media (min-width: 1024px) {	
+	 .site-logo img,
+	.site-logo svg {
+		max-height: var(--logo-desktop-height);
+		max-width: var(--logo-desktop-width);
+		width: auto;
+		height: auto;
+		object-fit: var(--logo-object-fit);
+		transition: var(--logo-transition) !important;
+	}
+	
+	/* Scrolled State */
+	.site-header.header-scrolled .site-logo img,
+	.site-header.header-scrolled .site-logo svg,
+	.site-header.header-scrolled-top .site-logo img,
+	.site-header.header-scrolled-top .site-logo svg {
+		max-height: var(--logo-scrolled-height);
+		max-width: var(--logo-scrolled-width);
+   }
+    .main-header {
+		padding-top: var(--header-padding-top-desktop);
+		padding-bottom: var(--header-padding-bottom-desktop);
+		padding-left: var(--header-padding-left-desktop) !important;
+		padding-right: var(--header-padding-right-desktop) !important;
+	}
+	.desktop-header{
+		column-gap: var(--navigation-padding);
+	}
+	.desktop-navigation .menu {
+		gap: var(--navigation-menu-item-gap);
+	}
+	
+  .site-header.site-header-center .menu-item-has-children:hover>a:before	{
+    -webkit-transform: rotate(180deg);
+    -moz-transform: rotate(180deg);
+    -ms-transform: rotate(180deg);
+    -o-transform: rotate(180deg);
+    transform: rotate(180deg);
+    } 
+
+	 .desktop-navigation.site-navigation a,
+	.site-navigation a {
+		font-size: var(--menu-desktop-font-size);
+		font-weight: var(--menu-desktop-font-weight);
+		text-transform: var(--menu-desktop-text-transform);
+		letter-spacing: var(--menu-desktop-letter-spacing);
+	}
+	
+	/* Desktop Submenu Typography */
+	.site-navigation .sub-menu a {
+		font-size: var(--menu-submenu-font-size);
+		font-weight: var(--menu-submenu-font-weight);
+		text-transform: var(--menu-submenu-text-transform);
+		letter-spacing: var(--menu-submenu-letter-spacing);
+	}
+	.site-navigation .menu-item-has-children > a::after{
+		width: var(--menu-desktop-arrow-width);
+		height: var(--menu-desktop-arrow-height);
+	}
+		.header-layout-logo-left-menu-right .desktop-navigation .sub-menu {
+		box-shadow: var(--menu-desktop-add-submenu-shadow);
+	}
+	
+}
+
+/* Navigation Base Styles */
+.site-navigation {
+	font-family: var(--font-navigation) !important;
+}
+
+.site-navigation a {
+	display: block;
+	position: relative;
+	line-height: 1.3;
+	transition: color 0.3s ease;
+	text-decoration: none;
+	/* Color set by CSS variable: --menu-text-color */
+}
+
+.site-navigation a:hover {
+	/* Color set by CSS variable: --menu-hover-color */
+}
+
+.site-navigation a:focus {
+	outline: none;
+	/* Color set by CSS variable: --menu-focus-color */
+}
+
+/* Active menu item */
+.site-navigation li.current-menu-item > a,
+.site-navigation li.current-menu-ancestor > a {
+	/* Color set by CSS variable: --menu-active-color */
+}
+
+/* Dropdown indicators */
+.site-navigation .menu-item-has-children > a::after {
+	content: "";
+	display: inline-block;	
+	margin-left: 10px;
+	margin-top: -3px;
+	vertical-align: middle;
+	transition: transform 0.25s ease;
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6' fill='none'%3e%3cpath d='M5 4.11815L1.2194 0.385991C1.0846 0.253613 0.903227 0.179443 0.714299 0.179443C0.52537 0.179443 0.343993 0.253613 0.209196 0.385991C0.142954 0.451025 0.0903371 0.528608 0.0544184 0.614208C0.0184998 0.699808 0 0.791707 0 0.884537C0 0.977367 0.0184998 1.06927 0.0544184 1.15487C0.0903371 1.24047 0.142954 1.31805 0.209196 1.38308L4.4949 5.6139C4.62969 5.74628 4.81107 5.82044 5 5.82044C5.18893 5.82044 5.37031 5.74628 5.5051 5.6139L9.7908 1.38331C9.85705 1.31827 9.90966 1.24069 9.94558 1.15509C9.9815 1.06949 10 0.97759 10 0.884759C10 0.791929 9.9815 0.70003 9.94558 0.61443C9.90966 0.52883 9.85705 0.451247 9.7908 0.386213C9.65601 0.253835 9.47463 0.179666 9.2857 0.179666C9.09677 0.179666 8.9154 0.253835 8.7806 0.386213L5 4.11815Z' fill='%23002B48'/%3e%3c/svg%3e");
+	background-size: contain;
+	background-repeat: no-repeat;
+	    -webkit-transform: rotate(0);
+    -moz-transform: rotate(0);
+    -ms-transform: rotate(0);
+    -o-transform: rotate(0);
+    transform: rotate(0);
+    -moz-transition: transform .25s;
+    -o-transition: transform .25s;
+    -webkit-transition: transform .25s;
+    transition: transform .25s ease 0s;
+}
+.site-navigation .menu-item-has-children.menu-open>a:after {
+    -webkit-transform: rotate(180deg);
+    -moz-transform: rotate(180deg);
+    -ms-transform: rotate(180deg);
+    -o-transform: rotate(180deg);
+    transform: rotate(180deg);
+}
+/* Submenu base styles */
+.desktop-navigation.site-navigation .sub-menu {
+	display: none !important;
+	position: absolute;
+	/* Background set by CSS variable: --submenu-bg */
+	/* Shadow set by CSS variable: --submenu-shadow */
+	min-width: 200px;
+	padding: var(--submenu-vertical-padding) 0;
+	z-index: 50;
+	top: 100%;
+	left: 0;
+}
+.site-header .sub-menu li > a{
+	position: relative;
+}
+.site-header .sub-menu li > a::before {
+    content: '';
+    position: absolute;
+    width: 3px;
+    height: 100%;
+    top: 0;
+    left: -12px;
+    transform: scaleY(0) !important;
+    transition: transform .5s ease 0s;
+    transform-origin: bottom left;
+}
+.site-header .sub-menu li a:hover::before, .site-header .sub-menu li a:focus::before, .site-header .sub-menu li.current-menu-item a::before {
+    transform: scaleY(1) !important;
+}
+.site-navigation .menu-item-has-children:hover > .sub-menu,
+.site-navigation .menu-item-has-children:focus-within > .sub-menu {
+	display: block;
+}
+
+.site-navigation .sub-menu li {
+	width: 100%;
+	padding : 0 var(--submenu-horizontal-padding);
+}
+.site-navigation .sub-menu li:not(:last-child) {
+	margin-bottom: var(--submenu-items-gap);
+}
+
+.site-navigation .sub-menu a {	
+	font-size: 0.875rem;
+	padding: 8px 0;
+	/* Color set by CSS variable: --submenu-text-color */
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.site-navigation .sub-menu a:hover,
+.site-navigation .sub-menu a:focus {
+	/* Color: --submenu-hover-text */
+	/* Background: --submenu-hover-bg */
+}
+
+/* Underline animation on menu items */
+.site-navigation > ul > li > a::before {
+	content: '';
+	position: absolute;
+	width: 100%;
+	height: 3px;
+	bottom: -7px;
+	left: 0;
+	transition: transform 0.25s ease-out;
+	/* Background set by CSS variable: --menu-underline-color */
+	transform: scaleX(0);
+	transform-origin: bottom right;
+}
+
+.site-navigation > ul > li > a:hover::before,
+.site-navigation > ul > li > a:focus::before,
+.site-navigation > ul > li.current-menu-item > a::before {
+	transform: scaleX(1);
+	transform-origin: bottom left;
+}
+
+/* Header CTA Button */
+.header-cta-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.75rem;
+	transition: all 0.3s ease;
+}
+
+/* Mobile Menu Styles */
+#mobile-menu li{
+	position: relative;
+}
+ #mobile-menu .site-navigation > ul > li > a:before,
+ #mobile-menu .site-navigation > ul > li.current-menu-item > a:before{
+	display: none !important;
+}
+#mobile-menu ul.sub-menu{
+	position: relative;
+}
+#mobile-menu li.menu-open ul.sub-menu {
+	margin-top: 7px;
+    width: 100%;
+	padding-block: 10px;
+}
+#mobile-menu {
+	/* Background set by CSS variable: --mobile-menu-bg */
+	transition: transform 0.3s ease, background-color 0.3s ease;
+}
+ul#menu-mobile-menu li.menu-open ul.sub-menu {
+    margin-top: 30px;
+}
+
+#mobile-menu .site-navigation a {
+	/* Color set by CSS variable: --mobile-menu-text */
+	width: 100%;
+}
+#mobile-menu .menu-item-has-children > a::after{
+	right: 0;
+	 position: absolute;
+    top: 50%;
+}
+#mobile-menu .site-navigation li.current-menu-item > a {
+	/* Color set by CSS variable: --mobile-menu-active */
+}
+
+#mobile-menu .flex.justify-between {
+	/* Border color set by CSS variable: --mobile-menu-border */
+}
+
+/* Mobile Menu Icons */
+#mobile-menu-toggle,
+#mobile-menu-close {
+	/* Color set by CSS variable: --mobile-icon-color */
+	transition: color 0.3s ease;
+}
+
+#mobile-menu-toggle:hover,
+#mobile-menu-close:hover {
+	opacity: 0.8;
+}
+
+/* Skip to content link - ADA compliance */
+.skip-link {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border-width: 0;
+}
+
+.skip-link:focus {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 9999;
+	padding: 1rem;
+	background-color: white;
+	color: black;
+	width: auto;
+	height: auto;
+	margin: 0;
+	overflow: visible;
+	clip: auto;
+	white-space: normal;
+}
+
+/* Scroll to top button */
+.scrollToTopBtn {
+	position: fixed;
+	bottom: 30px;
+	right: 30px;
+	z-index: 90;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.3s ease;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+.scrollToTopBtn.show {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+/* Focus visible styles - ADA compliance */
+*:focus-visible {
+	outline: 2px solid var(--menu-focus-color);
+	outline-offset: 2px;
+}
+
+/* ── Top Bar ── */
+.header-top-bar {
+    width: 100%;
+    color: var(--top-bar-text);
+}
+
+.header-top-bar__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--top-bar-gap);
+    padding-top:    var(--top-bar-pt);
+    padding-bottom: var(--top-bar-pb);
+    padding-left:   var(--top-bar-pl);
+    padding-right:  var(--top-bar-pr);
+}
+
+/* Layout variants */
+/* ── Single element layouts — alignment controlled by ACF ── */
+.header-top-bar--menu-only .header-top-bar__inner,
+.header-top-bar--cta-only .header-top-bar__inner,
+.header-top-bar--menu-center .header-top-bar__inner {
+    justify-content: var(--top-bar-align, flex-end);
+}
+
+/* ── Dual element layouts — always space-between ── */
+.header-top-bar--cta-left-menu-right .header-top-bar__inner {
+    justify-content: space-between;
+}
+
+/* ── CTA left, menu right — flip visual order only ── */
+.header-top-bar--cta-left-menu-right .header-top-bar__inner {
+    flex-direction: row-reverse;
+}
+
+/* Top Bar Nav */
+.top-bar-nav__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--top-bar-item-gap);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.top-bar-nav__list a {
+	font-family: var(--font-menu-top);
+    color: var(--top-bar-text);
+	font-size: var(--menu-top-font-size);
+	font-weight: var(--menu-top-font-weight);
+	text-transform: var(--menu-top-text-transform);
+	letter-spacing: var( --menu-top-letter-spacing);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.top-bar-nav__list a:hover,
+.top-bar-nav__list a:focus-visible {
+    color: var(--top-bar-hover);
+}
+.top-bar-nav__list .current-menu-item > a {
+    color: var(--top-bar-hover);
+}
+
+/* Mobile */
+@media (max-width: 1023px) {
+    .header-top-bar__inner {
+        padding-top:    var(--top-bar-pt-mob);
+        padding-bottom: var(--top-bar-pb-mob);
+        padding-left:   var(--top-bar-pl-mob);
+        padding-right:  var(--top-bar-pr-mob);
+    }
+	.header-top-bar.hide-top{
+		display: none;
+	}
+}
+
+/* Mobile menu hidden on desktop */
+@media (min-width: 1024px) {
+	.mobile-menu-toggle,
+	.mobile-menu {
+		display: none;
+	}	
+	.site-header .menu-item-has-children:hover>a:after {
+	-webkit-transform: rotate(180deg);
+	-moz-transform: rotate(180deg);
+	-ms-transform: rotate(180deg);
+	-o-transform: rotate(180deg);
+	transform: rotate(180deg);
+    }
+	.site-navigation .sub-menu {
+        display: block !important;
+        grid-template-rows: unset !important;
+        opacity: 1 !important;
+        overflow: visible !important;
+        transition: none !important;
+    }
+
+    .site-navigation .sub-menu > li {
+        min-height: unset !important;
+        overflow: visible !important;
+    }
+}
+
+/* Desktop menu hidden on mobile */
+@media (max-width: 1023.98px) {
+	.site-logo img,
+.site-logo svg {
+	max-height: var(--logo-mobile-height);
+	max-width: var(--logo-mobile-width);
+	width: auto;
+	height: auto;
+	object-fit: var(--logo-object-fit);
+	transition: var(--logo-transition) !important;
+}
+.site-navigation .sub-menu li:not(:last-child) {
+	margin-bottom: var(--submenu-items-gap-mobile) !important;
+}
+	.desktop-navigation {
+		display: none;
+	}
+	/* Submenu wrapper: collapsed by default using CSS grid */
+    .site-navigation .sub-menu {
+        display: grid !important;
+        grid-template-rows: 0fr;
+        opacity: 0;
+        overflow: hidden;
+        transition: grid-template-rows 0.3s ease-out, opacity 0.3s ease-out;
+    }
+    
+    .site-navigation .sub-menu > li {
+        min-height: 0;
+		height: 0;
+        overflow: hidden;
+    }
+	.site-navigation .menu-open .sub-menu > li {
+		height: auto;
+	}
+    /* Expanded state — toggled by JS adding .menu-open to the parent <li> */
+    .menu-item-has-children.menu-open > .sub-menu {
+        grid-template-rows: 1fr;
+        opacity: 1;
+    }
+	/* Third level sub-menu starts collapsed */
+    .site-navigation .sub-menu .sub-menu {
+        display: grid !important;
+        grid-template-rows: 0fr;
+        opacity: 0;
+        overflow: hidden;
+        transition: grid-template-rows 0.3s ease-out, opacity 0.3s ease-out;
+		padding-block: 0 !important;
+        margin-top: 0 !important;
+    }
+
+    .site-navigation .sub-menu .sub-menu > li {
+        min-height: 0;
+		height: 0;
+        overflow: hidden;
+    }
+	.site-navigation  .sub-menu .menu-open .sub-menu > li{
+		height: auto;
+	}
+    /* Only expand when parent li has .menu-open */
+    .sub-menu .menu-item-has-children.menu-open > .sub-menu {
+        grid-template-rows: 1fr;
+        opacity: 1;
+    }
+	.site-navigation .sub-menu {
+        padding-block: 0;
+        transition: grid-template-rows 0.3s ease-out, opacity 0.3s ease-out, padding 0.3s ease-out;
+    }
+
+    .menu-item-has-children.menu-open > .sub-menu {
+        padding-block: var(--submenu-vertical-padding, 10px);
+    }
+	  #mobile-menu .site-navigation a,
+		#mobile-menu nav a {
+			font-size: var(--menu-mobile-font-size);
+			font-weight: var(--menu-mobile-font-weight);
+			text-transform: var(--menu-mobile-text-transform);
+			letter-spacing: var(--menu-mobile-letter-spacing);
+		}
+			#mobile-menu .site-navigation .sub-menu a,
+		#mobile-menu nav .sub-menu a{
+			font-size: var(--menu-mobile-submenu-font-size);
+		}
+			.header-layout-logo-left-menu-right .desktop-navigation .sub-menu {
+			box-shadow: var(--menu-mobile-add-submenu-shadow);
+		}
+			.site-navigation .menu-item-has-children > a::after{
+			width: var(--menu-mobile-arrow-width);
+			height: var(--menu-mobile-arrow-height);
+		}
+}

@@ -1,0 +1,15 @@
+{
+    "name": "acf/featured-news",
+    "title": "Featured News",
+    "description": "A featured news content block that supports image and title.",
+    "category": "armada-hoffer",
+    "icon": "align-right",
+    "keywords": ["content featured news", "back and forth featured news", "media featured news and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "featured-news.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

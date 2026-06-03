@@ -1,0 +1,15 @@
+{
+    "name": "acf/hotspot",
+    "title": "Hotspot",
+    "description": "A general hotspot section.",
+    "category": "armada-hoffer",
+    "icon": "location-alt",
+    "keywords": ["hotspot", "info hotspot image", "image points"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "hotspot.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

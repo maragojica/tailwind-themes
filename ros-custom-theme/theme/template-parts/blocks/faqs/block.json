@@ -1,0 +1,19 @@
+{
+    "name": "acf/faqs",
+    "title": "FAQs",
+    "description": "A versatile block for frequently asked questions, suitable for full width and content block that supports media and text sections with buttons. The column order is reversible for flexible layout options.",
+    "category": "ROS Blocks",
+    "icon": "megaphone",
+    "keywords": ["questions", "answers"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "faqs.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },    
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3 
+}

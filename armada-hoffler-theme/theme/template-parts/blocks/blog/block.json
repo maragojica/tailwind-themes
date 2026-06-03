@@ -1,0 +1,15 @@
+{
+    "name": "acf/blog",
+    "title": "Blog",
+    "description": "A section with a heading, description, and buttons.",
+    "category": "armada-hoffer",
+    "icon": "edit-page",
+    "keywords": ["info blogs", "insights", "post block", "articles"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "blog.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

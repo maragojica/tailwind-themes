@@ -1,0 +1,19 @@
+{
+    "name": "acf/cards-icons",
+    "title": "Cards Icons",    
+    "description": "A section featuring cards with icons. The column layout is flexible and can be adjusted as needed.",
+    "category": "ROS Blocks",
+    "icon": "screenoptions",
+    "keywords": ["info", "cards icons", "call to action info"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "cards-icons.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },    
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3 
+}

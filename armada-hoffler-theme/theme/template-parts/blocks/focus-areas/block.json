@@ -1,0 +1,15 @@
+{
+    "name": "acf/focus-areas",
+    "title": "Focus Areas",
+    "description": "A versatile areas of focus content block that supports image, title and text sections.",
+    "category": "armada-hoffer",
+    "icon": "post-status",
+    "keywords": ["content focus areas", "back and forth focus areas", "media focus ares and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "focus-areas.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

@@ -1,0 +1,176 @@
+/**
+ * Custom styles to immediately follow Tailwind’s `utilities` layer
+ *
+ * Add your own utility classes to this theme. Complex utility classes should
+ * be added using Tailwind’s plugin system:
+ *
+ * https://tailwindcss.com/docs/adding-custom-styles#adding-custom-utilities
+ */
+
+ @layer utilities {
+  /* Text color utilities */
+  .text-ah-green {
+    color: var(--wp--preset--color--ah-green) !important;
+  }
+  .text-ah-dark-green {
+    color: var(--wp--preset--color--ah-dark-green) !important;
+  }
+  .text-ah-light-green-tint {
+    color: var(--wp--preset--color--ah-light-green-tint) !important;
+  }
+  .text-ah-dark-blue {
+    color: var(--wp--preset--color--ah-dark-blue) !important;
+  }  
+  .text-ah-light-blue {
+    color: var(--wp--preset--color--ah-light-blue) !important;
+  }
+  .text-ah-light-blue-tint {
+    color: var(--wp--preset--color--ah-light-blue-tint) !important;
+  }
+  .text-ah-dark-gray {
+    color: var(--wp--preset--color--ah-dark-gray) !important;
+  }
+  .text-ah-midnight {
+    color: var(--wp--preset--color--ah-midnight) !important;
+  }
+  .text-ah-silver {
+    color: var(--wp--preset--color--ah-silver) !important;
+  }
+  .text-ah-silver-tint {
+    color: var(--wp--preset--color--ah-silver-tint) !important;
+  }
+
+  /* Background color utilities */
+  .bg-ah-green {
+    background-color: var(--wp--preset--color--ah-green) !important;
+  }
+  .bg-ah-dark-green {
+    background-color: var(--wp--preset--color--ah-dark-green) !important;
+  }
+  .bg-ah-light-green-tint {
+    background-color: var(--wp--preset--color--ah-light-green-tint) !important;
+  }
+  .bg-ah-dark-blue {
+    background-color: var(--wp--preset--color--ah-dark-blue) !important;
+  }
+   
+  .bg-ah-light-blue {
+    background-color: var(--wp--preset--color--ah-light-blue) !important;
+  }
+  .bg-ah-light-blue-tint {
+    background-color: var(--wp--preset--color--ah-light-blue-tint) !important;
+  }
+  .bg-ah-dark-gray {
+    background-color: var(--wp--preset--color--ah-dark-gray) !important;
+  }
+  .bg-ah-midnight {
+    background-color: var(--wp--preset--color--ah-midnight) !important;
+  }
+  .bg-ah-silver {
+    background-color: var(--wp--preset--color--ah-silver) !important;
+  }
+  .bg-ah-silver-tint {
+    background-color: var(--wp--preset--color--ah-silver-tint) !important;
+  }
+
+  /* Border color utilities */
+  .border-ah-green {
+    border-color: var(--wp--preset--color--ah-green) !important;
+  }
+  .border-ah-dark-green {
+    border-color: var(--wp--preset--color--ah-dark-green) !important;
+  }
+  .border-ah-light-green-tint {
+    border-color: var(--wp--preset--color--ah-light-green-tint) !important;
+  }
+  .border-ah-dark-blue {
+    border-color: var(--wp--preset--color--ah-dark-blue) !important;
+  }
+  
+  .border-ah-light-blue {
+    border-color: var(--wp--preset--color--ah-light-blue) !important;
+  }
+  .border-ah-light-blue-tint {
+    border-color: var(--wp--preset--color--ah-light-blue-tint) !important;
+  }
+  .border-ah-dark-gray {
+    border-color: var(--wp--preset--color--ah-dark-gray) !important;
+  }
+  .border-ah-midnight {
+    border-color: var(--wp--preset--color--ah-midnight) !important;
+  }
+  .border-ah-silver {
+    border-color: var(--wp--preset--color--ah-silver) !important;
+  }
+  .border-ah-silver-tint {
+    border-color: var(--wp--preset--color--ah-silver-tint) !important;
+  }
+
+  /*Custom Shodows*/
+   .shadow-ah-custom {
+    box-shadow: 0px 4px 4px 0px rgba(106, 115, 123, 0.25);
+  }
+
+  /*Custom Off Canvas Menu*/
+  .bg-off-canvas-menu {
+   background: rgb(243, 250, 253);
+   box-shadow: 0px 4px 4px 0px rgba(106, 115, 123, 0.25);
+  }
+
+  /*Custom Gradient Background*/
+  .bg-custom-gradient {
+    background: linear-gradient(
+      180deg,
+      rgba(65, 71, 75, 0.00) 57.75%,
+      rgba(65, 71, 75, 0.85) 77.68%,
+      #41474B 100%
+    );
+  }
+
+.flex-container {
+  display: flex;
+  justify-content: center;  /* center items horizontally */
+  flex-wrap: wrap;          /* allow wrapping on smaller screens */
+  gap: 1rem;
+  max-width: 100%;
+}
+
+.flex-item {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: calc(100% / 6 - 1rem); /* 6 columns minus gap */
+  max-width: calc(100% / 6 - 1rem);
+  min-width: 0;
+  box-sizing: border-box;
+  text-align: center;
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+}
+
+/* Medium screens: 3 columns */
+@media (max-width: 1024px) {
+  .flex-item {
+    flex-basis: calc(100% / 3 - 1rem);
+    max-width: calc(100% / 3 - 1rem);
+  }
+}
+
+/* Small screens: 2 columns */
+@media (max-width: 640px) {
+  .flex-item {
+    flex-basis: calc(100% / 2 - 1rem);
+    max-width: calc(100% / 2 - 1rem);
+  }
+}
+
+/* Extra small screens: 1 column */
+@media (max-width: 400px) {
+  .flex-item {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+}
+
+
+   
+}

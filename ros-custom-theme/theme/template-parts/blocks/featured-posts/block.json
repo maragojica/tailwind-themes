@@ -1,0 +1,19 @@
+{
+    "name": "acf/featured-posts",
+    "title": "Featured Posts",
+    "description": "A featured posts content block that supports image and title.",
+    "category": "ROS Blocks",
+    "icon": "align-right",
+    "keywords": ["content featured posts", "back and forth featured posts", "media featured posts and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "featured-posts.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },    
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3 
+}

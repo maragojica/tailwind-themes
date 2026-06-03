@@ -1,0 +1,15 @@
+{
+    "name": "acf/assets-filter",
+    "title": "Assets Filter",
+    "description": "A assets filter section with a load more.",
+    "category": "lazarus-design-team",
+    "icon": "filter",
+    "keywords": ["assets", "filters assets", "assets list"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "assets-filter.php"
+    },
+    "supports": {
+        "anchor": true
+    }  
+}

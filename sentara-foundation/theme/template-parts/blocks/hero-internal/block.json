@@ -1,0 +1,15 @@
+{
+    "name": "acf/hero-internal",
+    "title": "Hero Internal",
+    "description": "A versatile hero block for internal pages that supports images and text sections with buttons.",
+    "category": "sentara-foundation",
+    "icon": "welcome-view-site",
+    "keywords": ["content block", "hero internal", "hero image and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "hero-internal.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

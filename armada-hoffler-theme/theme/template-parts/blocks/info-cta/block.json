@@ -1,0 +1,15 @@
+{
+    "name": "acf/infocta",
+    "title": "Info CTA",
+    "description": "A call to action section with a background image, heading, description, and buttons.",
+    "category": "armada-hoffer",
+    "icon": "feedback",
+    "keywords": ["info", "info cta", "call to action info"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "info-cta.php"
+    },
+    "supports": {
+        "anchor": true
+    }  
+}

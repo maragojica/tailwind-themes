@@ -1,0 +1,850 @@
+{
+    "key": "group_6977a79994291",
+    "title": "Spacing & Layout",
+    "fields": [
+        {
+            "key": "field_6977a79a2f22b",
+            "label": "Default Padding Desktop",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_6977a838c243f",
+            "label": "Default Padding Desktop Info",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Default spacing for desktop sections throughout the site.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_6977a88ec2440",
+            "label": "Padding Extra Small",
+            "name": "spacing_xsmall",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default extra small padding (e.g., 1.25rem, 20px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6977a9a675d99",
+            "label": "Padding Small",
+            "name": "spacing_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default extra small padding (e.g., 2.5rem, 40px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6977a9ed75d9a",
+            "label": "Padding Medium",
+            "name": "spacing_medium",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default extra small padding (e.g., 3.75rem, 60px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "60px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6977aa1375d9b",
+            "label": "Padding Large",
+            "name": "spacing_large",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default extra small padding (e.g., 5rem, 80px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "80px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6977aa3c75d9c",
+            "label": "Padding Extra Large",
+            "name": "spacing_xlarge",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default extra small padding (e.g., 6.25rem, 100px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "100px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6977ab08a0277",
+            "label": "Default Padding Mobile",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_6977aa6dab6e7",
+            "label": "Default Padding Mobile Info",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Default spacing for mobile sections throughout the site.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_6977aa89ab6e8",
+            "label": "Padding General Mobile",
+            "name": "padding_general_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default mobile padding (e.g., 3em, 48px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "3em",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699338ce89b75",
+            "label": "Sections Row Gap",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_699341c312037",
+            "label": "Sections Row Gap Desktop",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Default vertical padding (top and bottom space) inside the text column area, for desktop sections throughout the site.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69933ed389b78",
+            "label": "Row Gap Extra Small",
+            "name": "row_gap_xsmall",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default extra small row vertical gap (e.g., 1.8rem, 30px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "30px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69933b1189b76",
+            "label": "Row Gap Small",
+            "name": "row_gap_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small row vertical gap (e.g., 2.5rem, 40px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69933e6d89b77",
+            "label": "Row Gap Medium",
+            "name": "row_gap_medium",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default medium  row vertical gap (e.g., 3.75rem, 60px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "60px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69933f4c89b79",
+            "label": "Row Gap Large",
+            "name": "row_gap_large",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default large row vertical gap (e.g., 5rem, 80px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "80px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69933fa389b7a",
+            "label": "Row Gap Extra Large",
+            "name": "row_gap_xlarge",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default extra large row vertical gap (e.g., 7.5rem, 120px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "120px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699340c312036",
+            "label": "Sections Columns Gap",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_6993421a41f3c",
+            "label": "Sections Columns Gap Desktop",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Set a default horizontal gap between columns for all desktop sections across the site.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_699342a241f3d",
+            "label": "Column Gap Extra Small",
+            "name": "column_gap_xsmall",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default extra small column horizontal gap (e.g., 1.25rem, 20px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6993438141f3e",
+            "label": "Column Gap Small",
+            "name": "column_gap_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column horizontal gap (e.g., 2.5rem, 40px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699343bb41f3f",
+            "label": "Column Gap Medium",
+            "name": "column_gap_medium",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default medium column horizontal gap (e.g., 3.75rem, 60px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "60px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6993444e41f40",
+            "label": "Column Gap Large",
+            "name": "column_gap_large",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default large column horizontal gap (e.g., 5rem, 80px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "80px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6993447241f41",
+            "label": "Column Gap Extra Large",
+            "name": "column_gap_xlarge",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default extra large column horizontal gap (e.g., 8.75rem, 140px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "140px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc136e9295",
+            "label": "Cards Gap Desktop",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_699dc149e9296",
+            "label": "Cards Gap Horizontal (Desktop)",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Set a default horizontal gap between columns for all desktop cards across the site.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_699dc41ed4424",
+            "label": "Cards Gap Horizontal XSmall",
+            "name": "card_gap_h_xsmall",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column horizontal gap (e.g., 1.125rem, 18px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "18px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc2eee9297",
+            "label": "Cards Gap Horizontal Small",
+            "name": "card_gap_h_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column horizontal gap (e.g., 2rem, 32px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "32px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc340e9298",
+            "label": "Cards Gap Horizontal Medium",
+            "name": "card_gap_h_medium",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column horizontal gap (e.g., 3.125rem, 50px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "50px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc367e9299",
+            "label": "Cards Gap Horizontal Large",
+            "name": "card_gap_h_large",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column horizontal gap (e.g., 3.75rem, 60px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "60px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc481d4425",
+            "label": "Cards Gap Horizontal XLarge",
+            "name": "card_gap_h_xlarge",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column horizontal gap (e.g., 5rem, 80px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "80px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc569e6fe3",
+            "label": "Cards Gap Vertical (Desktop)",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Set a default vertical gap between columns for all desktop cards across the site.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_699dc5e8e6fe4",
+            "label": "Cards Gap Vestical XSmall",
+            "name": "card_gap_v_xsmall",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column vestical gap (e.g., 1.125rem, 18px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "18px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc608e6fe5",
+            "label": "Cards Gap Vertical Small",
+            "name": "card_gap_v_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column vertical gap (e.g., 2rem, 32px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "32px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc652e6fe6",
+            "label": "Cards Gap Vertical Medium",
+            "name": "card_gap_v_medium",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column vertical gap (e.g., 3.125rem, 50px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "50px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc67ce6fe7",
+            "label": "Cards Gap Vertical Large",
+            "name": "card_gap_v_large",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column vertical gap (e.g., 3.75rem, 60px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "60px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc681e6fe8",
+            "label": "Cards Gap Vertical XLarge",
+            "name": "card_gap_v_xlarge",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default small column vertical gap (e.g., 5rem, 80px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "80px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc6bde6fe9",
+            "label": "Cards Gap Mobile",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_699dc6d2e6fea",
+            "label": "Cards Gap Horizontal (Mobile)",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Set a default horizontal gap between columns for all mobile cards across the site.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_699dc783e6fec",
+            "label": "Cards Gap Horizontal Mobile",
+            "name": "card_gap_h_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default mobile column horizontal gap (e.g., 2rem, 32px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "32px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dc7afe6fed",
+            "label": "Cards Gap Vertical Mobile",
+            "name": "card_gap_v_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default mobile column vertical gap (e.g., 2rem, 32px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "20",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "32px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "style-settings-spacing"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Spacing & Layout for the ROS Theme",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1776186071
+}

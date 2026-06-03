@@ -1,0 +1,168 @@
+/*--------------------------------------------------------------
+# Header Layout: Logo Left - Menu Right
+# File: assets/css/headers/header-logo-left-menu-right.css
+# Only loads when this layout is selected
+--------------------------------------------------------------*/
+
+/* Desktop Header Layout */
+@media (min-width: 1024px) {
+    .header-layout-logo-left-menu-right .main-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Logo Section - Left */
+    .header-layout-logo-left-menu-right .header-logo-section {
+        display: flex;
+        align-items: center;
+        flex: 0 0 auto;
+    }
+
+    /* Navigation Section - Right */
+    .header-layout-logo-left-menu-right .header-nav-section {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 20px;
+        flex: 1 1 auto;
+    }
+
+    /* Primary Navigation */
+    .header-layout-logo-left-menu-right .desktop-navigation {
+        display: flex;
+        align-items: center;
+    }
+
+    .header-layout-logo-left-menu-right .desktop-navigation .menu {
+        display: flex;
+        align-items: center;       
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .header-layout-logo-left-menu-right .desktop-navigation .menu > li {
+        position: relative;
+        margin: 0;
+        padding: 0;
+    }
+
+    .header-layout-logo-left-menu-right .desktop-navigation .menu > li > a {       
+        transition: color 0.3s ease;
+        font-family: var(--font-navigation) !important;
+    }
+
+    /* Actions Section (Search + CTA) */
+    .header-layout-logo-left-menu-right .header-actions-section {
+        display: flex;
+        align-items: center;
+        gap: var(--search-cta-gap);
+        flex: 0 0 auto;
+    }
+}
+
+
+/* Mobile Header Layout */
+@media (max-width: 1023px) {
+    .header-layout-logo-left-menu-right .main-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+    }
+
+    .header-layout-logo-left-menu-right .header-logo-section {
+        display: flex;
+        align-items: center;
+    }
+
+    .header-layout-logo-left-menu-right .header-mobile-controls {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    /* Hide desktop navigation on mobile */
+    .header-layout-logo-left-menu-right .desktop-navigation {
+        display: none;
+    }
+
+    /* Hide desktop actions on mobile (CTA shows in mobile menu) */
+    .header-layout-logo-left-menu-right .header-actions-section {
+        display: none;
+    }
+}
+
+/* Menu Alignment Variations */
+@media (min-width: 1024px) {
+    /* Menu Left */
+    .header-menu-align-left .header-nav-section {
+        justify-content: flex-start;
+    }    
+
+    .header-menu-align-left .header-actions-section {
+        margin-left: auto;
+    }
+
+    /* Menu Center */
+    .header-menu-align-center .header-nav-section {
+        justify-content: center;
+    }
+
+    .header-menu-align-center .desktop-navigation {
+        justify-content: center;
+    }
+
+    .header-menu-align-center .header-actions-section {
+        margin-left: auto;
+    }
+
+    /* Menu Right (default) */
+    .header-menu-align-right .header-nav-section {
+        justify-content: flex-end;
+    }
+}
+
+/* Container vs Full Width */
+.header-container-type-container .main-header-inner {
+    max-width: 1200px; /* Adjust based on your container size */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header-container-type-full-width .main-header-inner {
+    width: 100%;
+}
+
+/* Submenu positioning for this layout */
+@media (min-width: 1024px) {
+    .header-layout-logo-left-menu-right .desktop-navigation .sub-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;       
+        min-width: 234px;
+        z-index: 50;
+        display: none !important;
+    }
+
+    .header-layout-logo-left-menu-right .desktop-navigation .menu-item-has-children:hover > .sub-menu,
+    .header-layout-logo-left-menu-right .desktop-navigation .menu-item-has-children:focus-within > .sub-menu {
+        display: block !important;
+    }
+
+    .header-layout-logo-left-menu-right .desktop-navigation .sub-menu li {
+        width: 100%;
+    }
+
+    .header-layout-logo-left-menu-right .desktop-navigation .sub-menu a {
+        display: block; 
+        transition: background-color 0.2s ease, color 0.2s ease;
+    }   
+
+    /* Nested submenus */
+    .header-layout-logo-left-menu-right .desktop-navigation .sub-menu .sub-menu {
+        left: 100%;
+        top: 0;
+    }
+}

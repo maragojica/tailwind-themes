@@ -1,0 +1,19 @@
+{
+    "name": "acf/posts-filter",
+    "title": "Posts Filter",
+    "description": "A posts filter block that supports category filters and a load more button.",
+    "category": "ROS Blocks",
+    "icon": "filter",
+    "keywords": ["filter posts", "card posts", "media posts and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "posts-filter.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },   
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3 
+}

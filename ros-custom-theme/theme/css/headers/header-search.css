@@ -1,0 +1,328 @@
+/*--------------------------------------------------------------
+# Header Search Styles 
+# File: css/headers/header-search.css
+# Only loads if search is enabled in ACF
+--------------------------------------------------------------*/
+
+/* Search Icon Button */
+.header-search-btn {
+    margin-left: var(--search-left-gap);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 400ms ease-in-out;
+    background: transparent;
+    border: none;
+    color: var(--search-text-color);
+}
+
+.header-search-btn:focus {
+    outline: none;
+}
+
+.header-search-btn:hover,
+.header-search-btn:focus {
+    color: var(--search-text-hover-color);
+}
+
+.header-search-btn span {
+    font-size: var(--menu-desktop-font-size);
+    font-weight: var(--menu-desktop-font-weight);
+    font-family: var(--font-search) !important;
+}
+
+.header-search-btn svg {
+    width: 16px;
+    height: 16px;
+    transition: all 300ms ease-in-out;
+}
+
+.search-divider {
+    width: 1px;
+    height: 16px;
+    background-color: var(--search-divider-color);
+}
+
+.header-search-btn.before-cta .search-divider {
+    margin-left: var(--search-divider-margin);
+}
+
+.header-search-btn.after-cta .search-divider {
+    margin-right: var(--search-divider-margin);
+}
+
+.header-search-btn:hover svg path,
+.header-search-btn:focus svg path {
+    stroke: var(--search-text-hover-color);
+}
+
+/* Search Popup Overlay
+   position (fixed/absolute) is set by JS based on sticky mode
+   top is always set by JS                                      */
+.search-popup {
+    left: 0;
+    width: 100vw;
+    height: 0;
+    top: 0;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 9999;
+    background-color: var(--search-popup-bg);
+    box-shadow: 0px 4px 4px 0px rgba(106, 115, 123, 0.25);
+    overflow: hidden;
+    transition: opacity 0.3s ease-in-out,
+                visibility 0.3s ease-in-out,
+                height 0s 0.3s;
+}
+
+.search-popup.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: all;
+    height: auto;
+    transition: opacity 0.3s ease-in-out,
+                visibility 0.3s ease-in-out,
+                height 0s;
+}
+
+/* Prevent body scroll when search is open */
+body.search-popup-open {
+    overflow: hidden;
+}
+
+/* Sticky header hidden state */
+.site-header.hide-on-scroll-down.header-hidden {
+    transform: translateY(-100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.site-header.hide-on-scroll-down {
+    transition: transform 0.3s ease-in-out;
+}
+
+/* WordPress Admin Bar */
+.admin-bar .site-header.fixed {
+    top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+    .admin-bar .site-header.fixed {
+        top: 46px;
+    }
+}
+
+/* Popup Content */
+.search-popup-content {
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (min-width: 768px) {
+    .search-popup-content {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+}
+
+/* Search Container */
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Search Form */
+.search-form {
+    width: 100%;
+    max-width: 751px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+/* Search Field */
+.search-field {
+    width: calc(100% - 33px);
+    padding: 4px 10px;
+    height: 35px;
+    outline: none;
+    transition: all 400ms ease-in-out;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.8px;
+    text-transform: capitalize;
+    font-size: 16px;
+    box-shadow: none;
+    color: var(--search-input-color);
+    background-color: var(--wp--preset--color--background);
+    border: 0.5px solid var(--search-border-color);
+    font-family: var(--font-search) !important;
+}
+
+.search-field:focus {
+    border-color: var(--search-button-color);
+    outline: 2px solid var(--search-button-color);
+    outline-offset: 2px;
+}
+
+.search-field::placeholder,
+.search-field::-webkit-input-placeholder,
+.search-field::-moz-placeholder,
+.search-field:-ms-input-placeholder,
+.search-field::-ms-input-placeholder {
+    color: var(--search-input-color);
+    opacity: 0.6;
+}
+
+@media (min-width: 768px) {
+    .search-field {
+        padding: 8px 15px;
+        height: 35px;
+        font-size: 18px;
+    }
+}
+
+/* Search Submit Button */
+.search-submit {
+    background: none;
+    cursor: pointer;
+    transition: all 400ms ease-in-out;
+    border: 2px solid transparent;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-submit:hover,
+.search-submit:focus {
+    border: 2px solid var(--search-button-bg-hover) !important;
+    background-color: var(--search-button-bg-hover) !important;
+}
+
+.search-submit:focus {
+    outline: 2px solid var(--search-button-bg-hover);
+    outline-offset: 2px;
+}
+
+.search-submit:hover svg rect,
+.search-submit:focus svg rect {
+    fill: var(--search-button-bg-hover);
+}
+
+.search-submit svg {
+    width: 33px;
+    height: 35px;
+}
+
+.search-submit svg rect {
+    fill: var(--search-button-bg);
+    transition: fill 0.3s ease;
+}
+
+.search-submit svg path {
+    stroke: var(--search-button-color);
+    transition: stroke 0.3s ease;
+}
+
+.search-submit:hover svg path,
+.search-submit:focus svg path {
+    stroke: var(--search-button-color-hover);
+}
+
+/* Mobile Search Form */
+.search-form-mobile {
+    height: 39px;
+    width: 100%;
+    background-color: var(--search-button-color);
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid var(--search-border-color);
+    font-family: var(--font-search) !important;
+    position: relative;
+}
+
+.search-form-mobile .search-submit svg path {
+    stroke: var(--search-button-color-mobile);
+    transition: stroke 0.3s ease;
+}
+
+.search-field-mobile {
+    width: 100%;
+    height: 100%;
+    outline: none;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0.64px;
+    text-transform: capitalize;
+    color: var(--search-input-color);
+    background: transparent;
+    border: none;
+    font-family: var(--font-search) !important;
+}
+
+.search-field-mobile:focus {
+    outline: none;
+}
+
+.search-form-mobile:focus-within {
+    outline: 2px solid var(--search-button-color);
+    outline-offset: 2px;
+}
+
+.search-field-mobile::placeholder,
+.search-field-mobile::-webkit-input-placeholder,
+.search-field-mobile::-moz-placeholder,
+.search-field-mobile:-ms-input-placeholder,
+.search-field-mobile::-ms-input-placeholder {
+    color: var(--search-input-color);
+    opacity: 0.6;
+}
+
+.search-form-mobile .search-submit {
+    width: 23px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+.search-form-mobile .search-submit svg {
+    width: 23px;
+    height: 22px;
+}
+
+/* ADA - Screen Reader Text */
+.search-form .sr-only,
+.search-form-mobile .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    white-space: nowrap;
+    border-width: 0;
+    clip: rect(0, 0, 0, 0);
+}
+
+/* Keyboard focus */
+.header-search-btn:focus-visible {
+    outline: 2px solid var(--wp--preset--color--primary);
+    outline-offset: 2px;
+}

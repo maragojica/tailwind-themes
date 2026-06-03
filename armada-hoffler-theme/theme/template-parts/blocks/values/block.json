@@ -1,0 +1,15 @@
+{
+    "name": "acf/values",
+    "title": "Our Values",
+    "description": "A versatile values content block that supports image, video and text sections with buttons. The column order is reversible for flexible layout options.",
+    "category": "armada-hoffer",
+    "icon": "heart",
+    "keywords": ["content values", "back and forth values", "media values"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "values.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

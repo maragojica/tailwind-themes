@@ -1,0 +1,19 @@
+{
+    "name": "acf/counters",
+    "title": "Counters",
+    "description": "A section featuring counters with icons. The column layout is flexible and can be adjusted as needed.",
+    "category": "ROS Blocks",
+    "icon": "editor-ol",
+    "keywords": ["counters", "cards numbers", "counters with icons"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "counters.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },   
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3 
+}

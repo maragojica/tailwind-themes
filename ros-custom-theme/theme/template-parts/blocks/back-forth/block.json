@@ -1,0 +1,19 @@
+{
+    "name": "acf/backforth",
+    "title": "Back & Forth",
+    "description": "A versatile back-and-forth content for full width and content block that supports media and text sections with buttons. The column order is reversible for flexible layout options.",
+    "category": "ROS Blocks",
+    "icon": "align-left",
+    "keywords": ["content block", "back and forth", "media video and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "back-forth.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },   
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3
+}

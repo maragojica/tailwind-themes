@@ -1,0 +1,15 @@
+{
+    "name": "acf/contact",
+    "title": "Contact",
+    "description": "A versatile contact block that supports images and text sections with buttons.",
+    "category": "sentara-foundation",
+    "icon": "email",
+    "keywords": ["content block", "contact", "media video and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "contact.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

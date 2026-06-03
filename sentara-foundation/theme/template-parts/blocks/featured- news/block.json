@@ -1,0 +1,15 @@
+{
+    "name": "acf/featurednews",
+    "title": "Featured Stories",
+    "description": "A block to display featured news articles with a cta.",
+    "category": "sentara-foundation",
+    "icon": "welcome-write-blog",
+    "keywords": ["content block", "featured news", "media"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "featured-news.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

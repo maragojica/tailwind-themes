@@ -1,0 +1,15 @@
+{
+    "name": "acf/about",
+    "title": "About Us",
+    "description": "A versatile about us content block that supports image, video and text sections with buttons. The column order is reversible for flexible layout options.",
+    "category": "armada-hoffer",
+    "icon": "money",
+    "keywords": ["content about", "back and forth about", "media about and text"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "about.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

@@ -1,0 +1,19 @@
+{
+    "name": "acf/contact",
+    "title": "Contact",
+    "description": "A versatile contact block for full width and content block that supports media and text sections with buttons. The column order is reversible for flexible layout options.",
+    "category": "ROS Blocks",
+    "icon": "feedback",
+    "keywords": ["contact form", "contact section", "contact us"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "contact.php",
+        "hideFieldsInSidebar": true,
+        "blockVersion": 3
+    },    
+    "supports": {
+        "anchor": true,
+        "reusable": true
+    },
+    "apiVersion": 3
+}

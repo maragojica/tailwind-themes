@@ -1,0 +1,15 @@
+{
+    "name": "acf/gallery-grid",
+    "title": "Gallery Grid",
+    "description": "A section displaying a grid of images.",
+    "category": "armada-hoffer",
+    "icon": "schedule",
+    "keywords": ["gallery", "grid", "images"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "gallery-grid.php"
+    },
+    "supports": {
+        "anchor": true
+    }  
+}

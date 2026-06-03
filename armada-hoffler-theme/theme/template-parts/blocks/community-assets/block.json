@@ -1,0 +1,15 @@
+{
+    "name": "acf/community-assets",
+    "title": "Community Assets",
+    "description": "A section displaying community assets.",
+    "category": "armada-hoffer",
+    "icon": "store",
+    "keywords": ["community", "assets", "individual properties"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "community-assets.php"
+    },
+    "supports": {
+        "anchor": true
+    }  
+}

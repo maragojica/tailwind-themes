@@ -1,0 +1,15 @@
+{
+    "name": "acf/project-details",
+    "title": "Project Details",
+    "description": "A section displaying project details with icons, heading, description, and buttons.",
+    "category": "armada-hoffer",
+    "icon": "list-view",
+    "keywords": ["project", "details", "information", "icons"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "project-details.php"
+    },
+    "supports": {
+        "anchor": true
+    }  
+}

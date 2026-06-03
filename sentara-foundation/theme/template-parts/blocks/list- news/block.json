@@ -1,0 +1,15 @@
+{
+    "name": "acf/listnews",
+    "title": "List Stories",
+    "description": "A block to display a list of news articles with a cta.",
+    "category": "sentara-foundation",
+    "icon": "excerpt-view",
+    "keywords": ["content block", "list news", "media"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "list-news.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

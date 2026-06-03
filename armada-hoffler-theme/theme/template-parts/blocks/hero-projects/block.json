@@ -1,0 +1,15 @@
+{
+    "name": "acf/hero-projects",
+    "title": "Hero Projects",
+    "description": "A internal hero for projects section with a background image and/or video, heading, description, and buttons. The column order is reversible for flexible layout options.",
+    "category": "armada-hoffer",
+    "icon": "welcome-view-site",
+    "keywords": ["hero internal projects", "banner internal projects", "intro projects"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "hero-projects.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

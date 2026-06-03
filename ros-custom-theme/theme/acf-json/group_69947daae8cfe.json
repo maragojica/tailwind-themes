@@ -1,0 +1,54 @@
+{
+    "key": "group_69947daae8cfe",
+    "title": "Pages Global Settings",
+    "fields": [
+        {
+            "key": "field_69947dab88323",
+            "label": "Add Top Body Padding?",
+            "name": "add_top_body_padding",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "post"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Global settings for all pages for the ROS Theme",
+    "show_in_rest": 0,
+    "display_title": "",
+    "modified": 1771345356
+}

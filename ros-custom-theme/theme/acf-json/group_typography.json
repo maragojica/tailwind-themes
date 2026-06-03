@@ -1,0 +1,4104 @@
+{
+    "key": "group_typography",
+    "title": "Typography",
+    "fields": [
+        {
+            "key": "field_69e8d92c383da",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Typography Guidelines<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'><strong>- Font weight<\/strong>: Choose a font weight available in the selected Font Family. Font weights are defined when the font is uploaded in Style Settings → Font Family.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_tab_button_typography",
+            "label": "Buttons",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_button_typography_info",
+            "label": "Button Info",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "These settings control text appearance for <strong>all button types and sizes<\/strong>. Button sizing and spacing are controlled in Style Settings > Button Styles.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_btn_font_weight",
+            "label": "Font Weight",
+            "name": "btn_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text weight for all buttons",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 700,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_btn_text_transform",
+            "label": "Text Transform",
+            "name": "btn_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text capitalization",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "Normal Case",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "capitalize",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_btn_line_height",
+            "label": "Line Height",
+            "name": "btn_line_height",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Vertical spacing of text",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "1": "Tight (1)",
+                "1.2": "Snug (1.2)",
+                "1.4": "Normal (1.4)",
+                "1.5": "Relaxed (1.5)",
+                "1.6": "Loose (1.6)"
+            },
+            "default_value": "normal",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_btn_hover_decoration",
+            "label": "Hover Text Decoration",
+            "name": "btn_hover_decoration",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text decoration on hover",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "underline": "Underline",
+                "none": "No Underline"
+            },
+            "default_value": "underline",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_button_responsive_info",
+            "label": "Responsive Button Typography",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Set different font sizes and letter spacing for desktop and mobile devices",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_btn_font_size_desktop",
+            "label": "Font Size (Desktop)",
+            "name": "btn_font_size_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Font size for desktop buttons (e.g., 16px, 1rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "16px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_btn_font_size_mobile",
+            "label": "Font Size (Mobile)",
+            "name": "btn_font_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Font size for mobile buttons",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "14px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_btn_tracking_desktop",
+            "label": "Letter Spacing (Desktop)",
+            "name": "btn_tracking_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Letter spacing for desktop (e.g., 0.32px, 0.02em)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.32px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_btn_tracking_mobile",
+            "label": "Letter Spacing (Mobile)",
+            "name": "btn_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Letter spacing for mobile",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.28px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tab_headings",
+            "label": "Headings (H1-H6)",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_headings_info",
+            "label": "Headings Info",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Configure font sizes, weights, line heights, and letter spacing for all heading levels. Set responsive sizes for mobile and desktop. Additional font and heading settings are controlled in Style Settings > Font Family.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_h1_heading_label",
+            "label": "H1 - Main Page Heading",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<strong>H1 Heading<\/strong> - Largest heading, typically one per page",
+            "new_lines": "",
+            "esc_html": 0
+        },
+        {
+            "key": "field_h1_font_size_desktop",
+            "label": "Font Size (Desktop)",
+            "name": "h1_font_size_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "H1 size on desktop (e.g., 40px, 2.5rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h1_font_size_mobile",
+            "label": "Font Size (Mobile)",
+            "name": "h1_font_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "H1 size on mobile (e.g., 36px, 2.25rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "36px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h1_font_weight",
+            "label": "Font Weight",
+            "name": "h1_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text weight",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 500,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_h1_line_height",
+            "label": "Line Height",
+            "name": "h1_line_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Line height (e.g., 1.2, 1.5)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.2",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h1_tracking_desktop",
+            "label": "Letter Spacing (Desktop)",
+            "name": "h1_tracking_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Desktop letter spacing",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.8px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h1_tracking_mobile",
+            "label": "Letter Spacing (Mobile)",
+            "name": "h1_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Mobile letter spacing",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.72px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h2_heading_label",
+            "label": "H2 - Section Heading",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<strong>H2 Heading<\/strong> - Major section headings",
+            "new_lines": "",
+            "esc_html": 0
+        },
+        {
+            "key": "field_h2_font_size_desktop",
+            "label": "Font Size (Desktop)",
+            "name": "h2_font_size_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "32px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h2_font_size_mobile",
+            "label": "Font Size (Mobile)",
+            "name": "h2_font_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "28px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h2_font_weight",
+            "label": "Font Weight",
+            "name": "h2_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 500,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_h2_line_height",
+            "label": "Line Height",
+            "name": "h2_line_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.2",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h2_tracking_desktop",
+            "label": "Letter Spacing (Desktop)",
+            "name": "h2_tracking_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.64px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h2_tracking_mobile",
+            "label": "Letter Spacing (Mobile)",
+            "name": "h2_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.56px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h3_heading_label",
+            "label": "H3 - Subsection Heading",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<strong>H3 Heading<\/strong> - Subsection headings",
+            "new_lines": "",
+            "esc_html": 0
+        },
+        {
+            "key": "field_h3_font_size_desktop",
+            "label": "Font Size (Desktop)",
+            "name": "h3_font_size_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "28px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h3_font_size_mobile",
+            "label": "Font Size (Mobile)",
+            "name": "h3_font_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "24px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h3_font_weight",
+            "label": "Font Weight",
+            "name": "h3_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 500,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_h3_line_height",
+            "label": "Line Height",
+            "name": "h3_line_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.3",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h3_tracking_desktop",
+            "label": "Letter Spacing (Desktop)",
+            "name": "h3_tracking_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.56px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h3_tracking_mobile",
+            "label": "Letter Spacing (Mobile)",
+            "name": "h3_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.48px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h4_heading_label",
+            "label": "H4 - Small Heading",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<strong>H4 Heading<\/strong> - Small headings and labels.",
+            "new_lines": "",
+            "esc_html": 0
+        },
+        {
+            "key": "field_h4_font_size_desktop",
+            "label": "Font Size (Desktop)",
+            "name": "h4_font_size_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "24px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h4_font_size_mobile",
+            "label": "Font Size (Mobile)",
+            "name": "h4_font_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h4_font_weight",
+            "label": "Font Weight",
+            "name": "h4_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 500,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_h4_line_height",
+            "label": "Line Height",
+            "name": "h4_line_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.4",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h4_tracking_desktop",
+            "label": "Letter Spacing (Desktop)",
+            "name": "h4_tracking_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.48px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h4_tracking_mobile",
+            "label": "Letter Spacing (Mobile)",
+            "name": "h4_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.4px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h5_heading_label",
+            "label": "H5 - Smaller Heading",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<strong>H5 Heading<\/strong> - Smaller headings and labels",
+            "new_lines": "",
+            "esc_html": 0
+        },
+        {
+            "key": "field_h5_font_size_desktop",
+            "label": "Font Size (Desktop)",
+            "name": "h5_font_size_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h5_font_size_mobile",
+            "label": "Font Size (Mobile)",
+            "name": "h5_font_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "18px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h5_font_weight",
+            "label": "Font Weight",
+            "name": "h5_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 500,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_h5_line_height",
+            "label": "Line Height",
+            "name": "h5_line_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.4",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h5_tracking_desktop",
+            "label": "Letter Spacing (Desktop)",
+            "name": "h5_tracking_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.4px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h5_tracking_mobile",
+            "label": "Letter Spacing (Mobile)",
+            "name": "h5_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.36px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h6_heading_label",
+            "label": "H6 - Smallest Heading",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<strong>H6 Heading<\/strong> - Smallest headings and labels.",
+            "new_lines": "",
+            "esc_html": 0
+        },
+        {
+            "key": "field_h6_font_size_desktop",
+            "label": "Font Size (Desktop)",
+            "name": "h6_font_size_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "18px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h6_font_size_mobile",
+            "label": "Font Size (Mobile)",
+            "name": "h6_font_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "16px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h6_font_weight",
+            "label": "Font Weight",
+            "name": "h6_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 500,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_h6_line_height",
+            "label": "Line Height",
+            "name": "h6_line_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.5",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h6_tracking_desktop",
+            "label": "Letter Spacing (Desktop)",
+            "name": "h6_tracking_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.36px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_h6_tracking_mobile",
+            "label": "Letter Spacing (Mobile)",
+            "name": "h6_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "16.66",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.32px",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tab_body_text",
+            "label": "Body Text & Paragraphs",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_body_text_info",
+            "label": "Body Text Info",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Configure typography for paragraphs and regular text content throughout your site.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_body_font_size",
+            "label": "Base Font Size (Desktop)",
+            "name": "body_font_size",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default text size (e.g., 16px, 1rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "16px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995d6831f38e",
+            "label": "Base Font Size (Mobile)",
+            "name": "body_font_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Default text size (e.g., 16px, 1rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "14px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_body_font_weight",
+            "label": "Font Weight",
+            "name": "body_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Default text weight",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 400,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_body_line_height",
+            "label": "Line Height (Desktop)",
+            "name": "body_line_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Line spacing (e.g., 1.5, 1.6)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.5",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995d6d21f38f",
+            "label": "Line Height (Mobile)",
+            "name": "body_line_height_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Line spacing (e.g., 1.5, 1.6)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.5",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_body_tracking",
+            "label": "Letter Spacing (Desktop)",
+            "name": "body_tracking",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Letter spacing (e.g., 0.32px, 0.02em)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.32px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995d6ef1f390",
+            "label": "Letter Spacing (Mobile)",
+            "name": "body_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Letter spacing (e.g., 0.32px, 0.02em)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.32px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_text_sizes_label",
+            "label": "Additional Text Sizes",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Define smaller and larger text variants (like .text-small, .text-large)",
+            "new_lines": "",
+            "esc_html": 0
+        },
+        {
+            "key": "field_6995da2d846f7",
+            "label": "Small Text Size (Desktop & Mobile)",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "new_lines": "",
+            "esc_html": 0
+        },
+        {
+            "key": "field_text_small_size",
+            "label": "Small Text Size (Desktop)",
+            "name": "text_small_size",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Small text size (e.g., 14px, 0.875rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "14px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995d899e91c5",
+            "label": "Small Text Size (Mobile)",
+            "name": "text_small_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Small text size (e.g., 14px, 0.875rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "12px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a3143d79d5",
+            "label": "Font Weight Small",
+            "name": "text_small_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Small text weight",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 400,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_text_small_line_height",
+            "label": "Small Text Line Height (Desktop)",
+            "name": "text_small_line_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.4",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995d8c4e91c6",
+            "label": "Small Text Line Height (Mobile)",
+            "name": "text_small_line_height_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.2",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_text_small_tracking",
+            "label": "Small Text Letter Spacing (Desktop)",
+            "name": "text_small_tracking",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.28px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995d8d3e91c7",
+            "label": "Small Text Letter Spacing (Mobile)",
+            "name": "text_small_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.22px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995da45846f8",
+            "label": "Large Sizes (Desktop & Mobile)",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "new_lines": "",
+            "esc_html": 0
+        },
+        {
+            "key": "field_text_large_size",
+            "label": "Large Text Size (Desktop)",
+            "name": "text_large_size",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Large text size (e.g., 18px, 1.125rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "18px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995d8f3e91c8",
+            "label": "Large Text Size (Mobile)",
+            "name": "text_large_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Large text size (e.g., 18px, 1.125rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "16px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a3226d79d6",
+            "label": "Font Weight Large",
+            "name": "text_large_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Large text weight",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 400,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_text_large_line_height",
+            "label": "Large Text Line Height (Desktop)",
+            "name": "text_large_line_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.5",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995d939e91c9",
+            "label": "Large Text Line Height (Mobile)",
+            "name": "text_large_line_height_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.3",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_text_large_tracking",
+            "label": "Large Text Letter Spacing (Desktop)",
+            "name": "text_large_tracking",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.36px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6995d956e91ca",
+            "label": "Large Text Letter Spacing (Mobile)",
+            "name": "text_large_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.36px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tab_lists",
+            "label": "Lists (UL\/OL)",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_lists_info",
+            "label": "Lists Info",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Configure typography for unordered (bullet) and ordered (numbered) lists.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_list_item_spacing",
+            "label": "List Item Spacing",
+            "name": "list_item_spacing",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Space between list items (e.g., 0.5rem, 8px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.5rem",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_list_indent",
+            "label": "List Indent",
+            "name": "list_indent",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Left indentation for lists (e.g., 1.5rem, 24px)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.5rem",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a351c7464c",
+            "label": "Eyebrow",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_697a352c7464d",
+            "label": "Eyebrow Info",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Configure typography for eyebrow.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_697a358c7464e",
+            "label": "Font Size (Desktop)",
+            "name": "eyebrow_font_size_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Font size for desktop eyebrow (e.g., 14px, 0.875rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "14px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a35bf7464f",
+            "label": "Font Size (Mobile)",
+            "name": "eyebrow_font_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Font size for mobile eyebrow",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "12px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a362a74650",
+            "label": "Line Height (Desktop)",
+            "name": "eyebrow_line_height",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Vertical spacing of text",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "1": "Tight (1)",
+                "1.2": "Snug (1.2)",
+                "1.4": "Normal (1.4)",
+                "1.5": "Relaxed (1.5)",
+                "1.6": "Loose (1.6)"
+            },
+            "default_value": "normal",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_6995d97ce91cb",
+            "label": "Line Height (Mobile)",
+            "name": "eyebrow_line_height_mobile",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Vertical spacing of text",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "1": "Tight (1)",
+                "1.2": "Snug (1.2)",
+                "1.4": "Normal (1.4)",
+                "1.5": "Relaxed (1.5)",
+                "1.6": "Loose (1.6)"
+            },
+            "default_value": "normal",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_697a370574651",
+            "label": "Font Weight",
+            "name": "eyebrow_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text weight",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 700,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_697a37fec57b2",
+            "label": "Letter Spacing (Desktop)",
+            "name": "eyebrow_tracking_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Desktop letter spacing",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.96px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a39f71b861",
+            "label": "Letter Spacing (Mobile)",
+            "name": "eyebrow_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Desktop letter spacing",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.76px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a3968dabe8",
+            "label": "Text Transform",
+            "name": "eyebrow_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text capitalization",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "Normal Case",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "uppercase",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_697a3c601024f",
+            "label": "Breadcrumbs",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_697a3c6c10250",
+            "label": "Breadcrumbs Info",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Configure typography for breadcrumbs.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_697a3cad10251",
+            "label": "Font Size (Desktop)",
+            "name": "breadcrumbs_font_size_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Font size for desktop eyebrow (e.g., 14px, 0.875rem)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "16px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a3cb210252",
+            "label": "Font Size (Mobile)",
+            "name": "breadcrumbs_font_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Font size for mobile eyebrow",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "12px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a3cc110254",
+            "label": "Letter Spacing (Desktop)",
+            "name": "breadcrumbs_tracking_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Desktop letter spacing",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.24px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a3cc510255",
+            "label": "Letter Spacing (Mobile)",
+            "name": "breadcrumbs_tracking_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Desktop letter spacing",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.20px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_697a436e8e696",
+            "label": "Font Weight",
+            "name": "breadcrumbs_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text weight",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 700,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_697a3cbb10253",
+            "label": "Line Height (Desktop)",
+            "name": "breadcrumbs_line_height",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Vertical spacing of text",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "1": "Tight (1)",
+                "1.2": "Snug (1.2)",
+                "1.4": "Normal (1.4)",
+                "1.5": "Relaxed (1.5)",
+                "1.6": "Loose (1.6)"
+            },
+            "default_value": "normal",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_6995d9b4e91cc",
+            "label": "Line Height (Mobile)",
+            "name": "breadcrumbs_line_height_mobile",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Vertical spacing of text",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "1": "Tight (1)",
+                "1.2": "Snug (1.2)",
+                "1.4": "Normal (1.4)",
+                "1.5": "Relaxed (1.5)",
+                "1.6": "Loose (1.6)"
+            },
+            "default_value": "normal",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_697a3ccf10256",
+            "label": "Text Transform",
+            "name": "breadcrumbs_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Text capitalization",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "Normal Case",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "capitalize",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_tab_menu_typography",
+            "label": "Menu",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_menu_typography_info",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Navigation Menu Typography<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Control font size, weight, and text transformation for all navigation menus across your site.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_desktop_menu_typography_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:20px 0 10px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Main Header Menu (Desktop)<\/h4>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_desktop_menu_font_size",
+            "label": "Font Size",
+            "name": "desktop_menu_font_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for main desktop menu",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 16,
+            "min": 10,
+            "max": 30,
+            "step": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_desktop_menu_font_weight",
+            "label": "Font Weight",
+            "name": "desktop_menu_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi-Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 400,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_desktop_menu_text_transform",
+            "label": "Text Transform",
+            "name": "desktop_menu_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "None (Normal Case)",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "none",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_desktop_menu_letter_spacing",
+            "label": "Letter Spacing",
+            "name": "desktop_menu_letter_spacing",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Space between letters",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": 0,
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69862354865e8",
+            "label": "Submenu Arrow Size (Width)",
+            "name": "desktop_submenu_arrow_width",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Width for main desktop submenu arrow",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 10,
+            "min": 10,
+            "max": 30,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_698623ec865e9",
+            "label": "Submenu Arrow Size (Height)",
+            "name": "desktop_submenu_arrow_height",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Height for main desktop submenu arrow",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 6,
+            "min": 6,
+            "max": 30,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69862420865ea",
+            "label": "Add Submenu Shadow?",
+            "name": "desktop_add_submenu_shadow",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Shadow for main desktop submenu",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_desktop_submenu_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:20px 0 10px 0;padding:10px;background:#f0f6fc;border-left:4px solid #0284c7;'>Desktop Submenu (Dropdown) Typography<\/h4>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_submenu_use_same_as_main",
+            "label": "Use Same Typography as Main Menu",
+            "name": "submenu_use_same_as_main",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Apply main menu typography to submenus",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_submenu_font_size",
+            "label": "Submenu Font Size",
+            "name": "submenu_font_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Usually smaller than main menu",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_submenu_use_same_as_main",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 14,
+            "min": 10,
+            "max": 24,
+            "step": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_submenu_font_weight",
+            "label": "Submenu Font Weight",
+            "name": "submenu_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_submenu_use_same_as_main",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi-Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 400,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_submenu_text_transform",
+            "label": "Submenu Text Transform",
+            "name": "submenu_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_submenu_use_same_as_main",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "None (Normal Case)",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "none",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_submenu_letter_spacing",
+            "label": "Submenu Letter Spacing",
+            "name": "submenu_letter_spacing",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_submenu_use_same_as_main",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_top_header_menu_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 10px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Top Header Menu Typography<\/h4>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_top_menu_use_same_as_main",
+            "label": "Use Same Typography as Main Menu",
+            "name": "top_menu_use_same_as_main",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Apply main menu typography to top header menu",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_top_menu_font_size",
+            "label": "Top Menu Font Size",
+            "name": "top_menu_font_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Usually smaller than main menu",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_top_menu_use_same_as_main",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 14,
+            "min": 10,
+            "max": 24,
+            "step": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_top_menu_font_weight",
+            "label": "Top Menu Font Weight",
+            "name": "top_menu_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_top_menu_use_same_as_main",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi-Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 400,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_top_menu_text_transform",
+            "label": "Top Menu Text Transform",
+            "name": "top_menu_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_top_menu_use_same_as_main",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "None (Normal Case)",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "none",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_top_menu_letter_spacing",
+            "label": "Top Menu Letter Spacing",
+            "name": "top_menu_letter_spacing",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_top_menu_use_same_as_main",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_mobile_menu_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 10px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Mobile Menu Typography<\/h4>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_mobile_menu_use_same_as_desktop",
+            "label": "Use Same Typography as Desktop Menu",
+            "name": "mobile_menu_use_same_as_desktop",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Apply desktop menu typography to mobile menu",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_mobile_menu_font_size",
+            "label": "Mobile Menu Font Size",
+            "name": "mobile_menu_font_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for mobile slide-out menu",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_menu_use_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 16,
+            "min": 12,
+            "max": 28,
+            "step": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_69973a34d0c9b",
+            "label": "Mobile Sub Menu Font Size",
+            "name": "mobile_submenu_font_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for mobile slide-out menu",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_menu_use_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 14,
+            "min": 12,
+            "max": 28,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_mobile_menu_font_weight",
+            "label": "Mobile Menu Font Weight",
+            "name": "mobile_menu_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_menu_use_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi-Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 400,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_mobile_menu_text_transform",
+            "label": "Mobile Menu Text Transform",
+            "name": "mobile_menu_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_menu_use_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "None (Normal Case)",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "none",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_mobile_menu_letter_spacing",
+            "label": "Mobile Menu Letter Spacing",
+            "name": "mobile_menu_letter_spacing",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_mobile_menu_use_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69862453865eb",
+            "label": "Submenu Arrow Size (Width)",
+            "name": "mobile_submenu_arrow_width",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Width for main desktop submenu arrow",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 16,
+            "min": 10,
+            "max": 30,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69862462865ec",
+            "label": "Submenu Arrow Size (Height)",
+            "name": "mobile_submenu_arrow_height",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Height for main desktop submenu arrow",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 9,
+            "min": 9,
+            "max": 30,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_6986246a865ed",
+            "label": "Add Submenu Shadow?",
+            "name": "mobile_add_submenu_shadow",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Shadow for main mobile submenu",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_footer_menu_label",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 10px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Footer Menu Typography (Desktop)<\/h4>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_footer_menu_use_same_as_desktop",
+            "label": "Use Same Typography as Desktop Menu",
+            "name": "footer_menu_use_same_as_desktop",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Apply desktop menu typography to footer menus",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_footer_menu_font_size",
+            "label": "Footer Menu Font Size",
+            "name": "footer_menu_font_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for footer navigation",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_use_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 14,
+            "min": 10,
+            "max": 24,
+            "step": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_footer_menu_font_weight",
+            "label": "Footer Menu Font Weight",
+            "name": "footer_menu_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_use_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi-Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 400,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_menu_text_transform",
+            "label": "Footer Menu Text Transform",
+            "name": "footer_menu_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_use_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "None (Normal Case)",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "none",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_footer_menu_letter_spacing",
+            "label": "Footer Menu Letter Spacing",
+            "name": "footer_menu_letter_spacing",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_footer_menu_use_same_as_desktop",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69baa2adf1421",
+            "label": "Footer Menu Title Font Size",
+            "name": "footer_menu_title_font_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for footer navigation titles",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 18,
+            "min": 10,
+            "max": 24,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69baa2fff1422",
+            "label": "Footer Menu Title Font Weight",
+            "name": "footer_menu_title_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi-Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 600,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69baa3c1f1423",
+            "label": "Footer Menu Title Text Transform",
+            "name": "footer_menu_title_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "None (Normal Case)",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "none",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69baa3dbf1424",
+            "label": "Footer Menu Title Letter Spacing",
+            "name": "footer_menu_title_letter_spacing",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69baacda380e2",
+            "label": "Footer Contact Label Font Size",
+            "name": "footer_contact_label_font_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for footer contact labels",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 16,
+            "min": 10,
+            "max": 24,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69baad48380e3",
+            "label": "Footer Contact Label Font Weight",
+            "name": "footer_contact_label_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi-Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 700,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69baad6e380e4",
+            "label": "Footer Contact Label Text Transform",
+            "name": "footer_contact_label_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "None (Normal Case)",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "uppercase",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69baad91380e5",
+            "label": "Footer Contact Label Letter Spacing",
+            "name": "footer_contact_label_letter_spacing",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.96",
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bbfcefb34ff",
+            "label": "Footer Contact Text Font Size",
+            "name": "footer_contact_text_font_size",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for footer navigation titles",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 16,
+            "min": 10,
+            "max": 24,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bbfd2eb3500",
+            "label": "Footer Contact Text Font Weight",
+            "name": "footer_contact_text_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi-Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 400,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69bbfe59b3503",
+            "label": "Footer Contact Text Line Height",
+            "name": "footer_contact_text_line_height",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Line spacing (e.g., 1.5, 1.6)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.6",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69bbfd66b3501",
+            "label": "Footer Contact Text Transform",
+            "name": "footer_contact_text_transform",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "None (Normal Case)",
+                "uppercase": "UPPERCASE",
+                "lowercase": "lowercase",
+                "capitalize": "Capitalize Each Word"
+            },
+            "default_value": "capitalize",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69bbfde3b3502",
+            "label": "Footer Contact Text Letter Spacing",
+            "name": "footer_contact_text_letter_spacing",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.32",
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bbf9d9e40a0",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h4 style='margin:25px 0 10px 0;padding:10px;background:#f9f9f9;border-left:4px solid #2271b1;'>Footer Menu Typography (Mobile)<\/h4>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69bbfb68e40a6",
+            "label": "Use Same Typography as Desktop Footer",
+            "name": "footer_menu_use_same_as_desktop_footer",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Apply desktop menu typography to footer menus",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_69bbfa38e40a2",
+            "label": "Mobile Footer Menu Font Size",
+            "name": "footer_menu_font_size_mobile",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for footer navigation",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69bbfb68e40a6",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 14,
+            "min": 10,
+            "max": 24,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bbfa9be40a3",
+            "label": "Mobile Footer Menu Letter Spacing",
+            "name": "footer_menu_letter_spacing_mobile",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69bbfb68e40a6",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bbfb1de40a4",
+            "label": "Mobile Footer Menu Title Font Size",
+            "name": "footer_menu_title_font_size_mobile",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for footer navigation titles",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69bbfb68e40a6",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 18,
+            "min": 10,
+            "max": 24,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bbfb49e40a5",
+            "label": "Mobile Footer Menu Title Letter Spacing",
+            "name": "footer_menu_title_letter_spacing_mobile",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69bbfb68e40a6",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bc0179b3507",
+            "label": "Mobile Footer Contact Label Font Size",
+            "name": "footer_contact_label_font_size_mobile",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for footer navigation titles",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 16,
+            "min": 10,
+            "max": 24,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bc0333b3508",
+            "label": "Mobile Footer Contact Label Letter Spacing",
+            "name": "footer_contact_label_letter_spacing_mobile",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.96",
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bbff1ab3505",
+            "label": "Mobile Footer Contact Text Font Size",
+            "name": "footer_contact_text_font_size_mobile",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Font size for footer navigation titles",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69bbfb68e40a6",
+                        "operator": "!=",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 16,
+            "min": 10,
+            "max": 24,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": 1,
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bbff27b3506",
+            "label": "Mobile Footer Contact Text Letter Spacing",
+            "name": "footer_contact_text_letter_spacing_mobile",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0.32",
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": "px"
+        },
+        {
+            "key": "field_69bbfe5eb3504",
+            "label": "Mobile Footer Contact Text Line Height",
+            "name": "footer_contact_text_line_height_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Line spacing (e.g., 1.5, 1.6)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.5",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "style-settings-typography"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Complete typography settings for buttons, headings, body text, lists, and navigation menus",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1777912260
+}

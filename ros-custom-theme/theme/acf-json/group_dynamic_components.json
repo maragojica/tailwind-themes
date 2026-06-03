@@ -1,0 +1,3249 @@
+{
+    "key": "group_dynamic_components",
+    "title": "Theme Components & Block Sizes",
+    "fields": [
+        {
+            "key": "field_components_tab_icons",
+            "label": "Icon Card",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_icon_sizes_message",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Icon Sizes<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Set the icon image\/svg sizes. Use <code>px<\/code>, <code>rem<\/code>, or <code>em<\/code>.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_icon_size_small",
+            "label": "Icon Size — Small",
+            "name": "icon_size_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "32px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "32px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_icon_size_medium",
+            "label": "Icon Size — Medium",
+            "name": "icon_size_medium",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "48px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "48px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_icon_size_large",
+            "label": "Icon Size — Large",
+            "name": "icon_size_large",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "64px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "64px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_icon_size_xlarge",
+            "label": "Icon Size — XLarge",
+            "name": "icon_size_xlarge",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "80px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "80px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_icon_wrapper_message",
+            "label": "Icon Wrapper Sizes",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Set the size of the box\/circle that wraps the icon.",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_icon_wrapper_size_small",
+            "label": "Icon Wrapper — Small",
+            "name": "icon_wrapper_size_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "60px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "60px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_icon_wrapper_size_medium",
+            "label": "Icon Wrapper — Medium",
+            "name": "icon_wrapper_size_medium",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "80px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "80px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_icon_wrapper_size_large",
+            "label": "Icon Wrapper — Large",
+            "name": "icon_wrapper_size_large",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "100px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "100px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_icon_wrapper_size_xlarge",
+            "label": "Icon Wrapper — XLarge",
+            "name": "icon_wrapper_size_xlarge",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "120px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "120px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_icon_style_message",
+            "label": "Icon Wrapper Style",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Spacing and shape of the icon wrapper.",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_icon_border_radius",
+            "label": "Card Icon Border Radius",
+            "name": "icon_border_radius",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the rounded corners of the icon card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "12px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "12px or 50%",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69f3671aba027",
+            "label": "Icon Rounded",
+            "name": "icon_rounded",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the rounded corners of the icon image.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "50%",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "12px or 50%",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_icon_padding",
+            "label": "Icon Padding (inside wrapper)",
+            "name": "icon_padding_wrapper",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Set the internal spacing between the icon and the edges of its wrapper.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "16px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "16px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_icon_gap",
+            "label": "Icon To Text Gap",
+            "name": "icon_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Space below the icon for vertical cards.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "20px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69de6968f20c6",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Card Borders<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Adjust the border weight of the icon card.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69d3d66d3d837",
+            "label": "Card Border",
+            "name": "card_icon_border",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the card border of the icon card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "4px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "4px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69d3d6ad3d838",
+            "label": "Card Border Color",
+            "name": "card_icon_border_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Border color of the icon card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69de69a2cc800",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Card Paddings<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Manage the internal spacing of each icon card.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_699dd61eda41c",
+            "label": "Stacked Icon Card (Horizontal Padding)",
+            "name": "stacked_padding_icon_card",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Spacing between the icon and the card content.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "25px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "32px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699dda79da41e",
+            "label": "Card Padding — Small",
+            "name": "card_padding_icon_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the small spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "20px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699ddb73da41f",
+            "label": "Card Padding — Medium",
+            "name": "card_padding_icon_medium",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the medium spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "36px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "36px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699ddb90da420",
+            "label": "Card Padding — Large",
+            "name": "card_padding_icon_large",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the large spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "45px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "45px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_699ddc670a764",
+            "label": "Card Padding — Mobile",
+            "name": "card_padding_icon_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the large spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "25px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "25px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_components_tab_cards",
+            "label": "Media Card",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_69de69da7c74a",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Card Paddings<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Manage the internal spacing of each media card. Use px, rem, or em.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69a5ccf09f82a",
+            "label": "Card Padding — Small",
+            "name": "card_padding_media_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the small spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "20px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69a5ccf49f82b",
+            "label": "Card Padding — Medium",
+            "name": "card_padding_media_medium",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the medium spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "36px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "36px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69a5ccf79f82c",
+            "label": "Card Padding — Large",
+            "name": "card_padding_media_large",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the large spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "45px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69a5ccfc9f82d",
+            "label": "Card Padding — Mobile",
+            "name": "card_padding_media_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the large spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "25px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "25px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69de6a007c74b",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Card Media Size<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Manage the size of media per each card.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69a6f29d4d703",
+            "label": "Card Media — Small",
+            "name": "card_media_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the small spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "13em",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "20px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69a6f30b4d704",
+            "label": "Card Media — Medium",
+            "name": "card_media_medium",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the small spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "16em",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "20px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69a6f37f4d705",
+            "label": "Card Media — Large",
+            "name": "card_media_large",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the small spacing inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "23em",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "20px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69a6faa93ac66",
+            "label": "Card Media Border Radius",
+            "name": "card_media_border_radius",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Adjust the rounded corners of the media card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "12px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "12px or 50%",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_components_tab_faq",
+            "label": "Accordion",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_69de6a417ac4c",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Accordion Icon<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Choose how the open\/close indicator icon behaves. The icon SVG is inlined (using <code>fill=\"currentColor\"<\/code>) so icon colors below take full effect.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_faq_icon_style",
+            "label": "Icon Behavior",
+            "name": "faq_icon_style",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "\"Swap\" uses two separate SVGs (plus\/minus). \"Rotate\" uses one SVG and rotates it on open — great for chevrons or arrows.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "swap": "Swap (Plus → Minus SVGs)",
+                "rotate": "Rotate Single Icon"
+            },
+            "default_value": "swap",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_faq_icon_size",
+            "label": "Icon Size",
+            "name": "faq_icon_size",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Width\/height applied to the icon wrapper. Use px, rem, or em.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "27px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "27px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_faq_icon_border_radius",
+            "label": "Icon Bg Border Radius",
+            "name": "faq_icon_bg_border_radius",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Corner radius of the icon background pill\/square. 0 = square, 50 = circle.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 8,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "prepend": "",
+            "append": "px",
+            "allow_in_bindings": 1,
+            "placeholder": 8
+        },
+        {
+            "key": "field_faq_svg_source_msg",
+            "label": "Icon SVG Source",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Paste SVG code directly, or upload an SVG file. SVG code takes priority if both are provided. <strong>Use <code>fill=\"currentColor\"<\/code><\/strong> in your SVG paths so the color controls below work automatically.",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_faq_svg_closed_code",
+            "label": "SVG Code — Closed State",
+            "name": "faq_svg_closed_code",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Paste full SVG markup. Must use fill=\"currentColor\" for color to work.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"30\" height=\"30\" viewBox=\"0 0 30 30\" fill=\"none\"><path d=\"M4.47329 25.5267C3.06664 24.1497 1.94702 22.5074 1.17923 20.6949C0.411429 18.8824 0.0106949 16.9356 0.000211169 14.9672C-0.0102726 12.9987 0.369702 11.0478 1.11815 9.22717C1.86659 7.40657 2.96865 5.75246 4.36056 4.36056C5.75246 2.96865 7.40657 1.86659 9.22717 1.11815C11.0478 0.369702 12.9987 -0.0102726 14.9672 0.000211169C16.9356 0.0106949 18.8824 0.411429 20.6949 1.17923C22.5074 1.94702 24.1497 3.06664 25.5267 4.47329C26.9334 5.85028 28.053 7.49256 28.8208 9.30509C29.5886 11.1176 29.9893 13.0644 29.9998 15.0328C30.0103 17.0013 29.6303 18.9522 28.8819 20.7728C28.1334 22.5934 27.0313 24.2475 25.6394 25.6394C24.2475 27.0313 22.5934 28.1334 20.7728 28.8819C18.9522 29.6303 17.0013 30.0103 15.0328 29.9998C13.0644 29.9893 11.1176 29.5886 9.30509 28.8208C7.49256 28.053 5.85028 26.9334 4.47329 25.5267ZM2.81908 15C2.81908 17.4092 3.53348 19.7642 4.87193 21.7674C6.21039 23.7705 8.11279 25.3318 10.3386 26.2537C12.5643 27.1756 15.0135 27.4169 17.3764 26.9469C19.7392 26.4769 21.9097 25.3167 23.6132 23.6132C25.3167 21.9097 26.4769 19.7392 26.9469 17.3764C27.4169 15.0135 27.1756 12.5643 26.2537 10.3386C25.3318 8.11279 23.7705 6.21039 21.7674 4.87193C19.7642 3.53348 17.4092 2.81908 15 2.81908C11.7705 2.82276 8.67442 4.10728 6.39085 6.39085C4.10728 8.67442 2.82276 11.7705 2.81908 15ZM13.6469 20.4146V16.3531H9.58677C9.22781 16.3531 8.88355 16.2105 8.62972 15.9567C8.3759 15.7029 8.2333 15.3586 8.2333 14.9997C8.2333 14.6407 8.3759 14.2964 8.62972 14.0426C8.88355 13.7888 9.22781 13.6462 9.58677 13.6462H13.6469V9.58677C13.6469 9.22781 13.7895 8.88355 14.0433 8.62972C14.2971 8.3759 14.6414 8.2333 15.0003 8.2333C15.3593 8.2333 15.7036 8.3759 15.9574 8.62972C16.2112 8.88355 16.3538 9.22781 16.3538 9.58677V13.6469H20.4152C20.7742 13.6469 21.1184 13.7895 21.3723 14.0433C21.6261 14.2971 21.7687 14.6414 21.7687 15.0003C21.7687 15.3593 21.6261 15.7036 21.3723 15.9574C21.1184 16.2112 20.7742 16.3538 20.4152 16.3538H16.3531V20.4152C16.3531 20.7742 16.2105 21.1184 15.9567 21.3723C15.7029 21.6261 15.3586 21.7687 14.9997 21.7687C14.6407 21.7687 14.2964 21.6261 14.0426 21.3723C13.7888 21.1184 13.6462 20.7742 13.6462 20.4152L13.6469 20.4146Z\" fill=\"currentColor\"\/><\/svg>",
+            "maxlength": "",
+            "rows": 5,
+            "new_lines": "br",
+            "allow_in_bindings": 1,
+            "placeholder": ""
+        },
+        {
+            "key": "field_faq_svg_closed_file",
+            "label": "SVG File — Closed State (fallback)",
+            "name": "faq_svg_closed_file",
+            "aria-label": "",
+            "type": "file",
+            "instructions": "Upload .svg file. Only used if SVG Code field is empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_size": "",
+            "max_size": "",
+            "mime_types": "svg",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_faq_svg_open_code",
+            "label": "SVG Code — Open State",
+            "name": "faq_svg_open_code",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Only used in Swap mode. Leave empty to auto-use the Closed SVG for Rotate mode.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_faq_icon_style",
+                        "operator": "==",
+                        "value": "swap"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 5,
+            "new_lines": "br",
+            "allow_in_bindings": 1,
+            "placeholder": ""
+        },
+        {
+            "key": "field_faq_svg_open_file",
+            "label": "SVG File — Open State (fallback)",
+            "name": "faq_svg_open_file",
+            "aria-label": "",
+            "type": "file",
+            "instructions": "Upload .svg file. Only used if SVG Code field is empty.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_faq_icon_style",
+                        "operator": "==",
+                        "value": "swap"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_size": "",
+            "max_size": "",
+            "mime_types": "svg",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_faq_icon_rotate_deg",
+            "label": "Rotation Degrees",
+            "name": "faq_icon_rotate_deg",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Degrees to rotate on open. 180 = flip chevron up→down.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_faq_icon_style",
+                        "operator": "==",
+                        "value": "rotate"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 180,
+            "min": 0,
+            "max": 360,
+            "step": 45,
+            "prepend": "",
+            "append": "°",
+            "allow_in_bindings": 1,
+            "placeholder": 180
+        },
+        {
+            "key": "field_faq_icon_colors_msg",
+            "label": "Icon Colors",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Select a theme color for the icon.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_faq_icon_color_closed_preset",
+            "label": "Icon Color — Closed",
+            "name": "faq_icon_color_closed_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Fill color when accordion is collapsed.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_faq_icon_color_open_preset",
+            "label": "Icon Color — Open",
+            "name": "faq_icon_color_open_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Fill color when accordion is expanded.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_faq_icon_bg_msg",
+            "label": "Icon Background",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Optional background behind the icon. Set to “none” (leave blank) to disable.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_faq_icon_bg_enabled",
+            "label": "Enable Icon Background",
+            "name": "faq_icon_bg_enabled",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show a colored background box\/pill behind the icon.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "ui": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No",
+            "allow_in_bindings": 1,
+            "message": ""
+        },
+        {
+            "key": "field_faq_icon_bg_color_preset",
+            "label": "Bg Icon Color",
+            "name": "faq_icon_bg_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color of the icon wrapper.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_faq_icon_bg_enabled",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_faq_icon_bg_color_hover_preset",
+            "label": "Bg Icon Color — Hover",
+            "name": "faq_icon_bg_color_hover_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color on hover.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_faq_icon_bg_enabled",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "quinternary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_faq_icon_bg_padding",
+            "label": "Bg Padding",
+            "name": "faq_icon_bg_padding",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Padding inside the icon background.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_faq_icon_bg_enabled",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "10px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "10px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69de6a8a45d65",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Accordion Colors<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Select a theme color for the Accordion background, title and text.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69b187e817df1",
+            "label": "Enable Accordion Background",
+            "name": "faq_bg_enabled",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show a colored background box\/pill behind the accordion.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No",
+            "ui": 1
+        },
+        {
+            "key": "field_69b1880817df2",
+            "label": "Bg Accordion Color",
+            "name": "faq_bg_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color of the icon wrapper.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69b187e817df1",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary-light",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69b1885a17df3",
+            "label": "Title Accordion Color",
+            "name": "title_accordion_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color of the icon wrapper.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "quaternary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69b1888e17df4",
+            "label": "Text Accordion Color",
+            "name": "text_faq_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color of the icon wrapper.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69b18c3d1e423",
+            "label": "Accordion Borders and Shadows",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Controls the border and shadow styling of accordion items.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69b18ca61e425",
+            "label": "Enable Shadow?",
+            "name": "faq_shadow_enabled",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No",
+            "ui": 1
+        },
+        {
+            "key": "field_69b18cfe1e426",
+            "label": "Shadow Color",
+            "name": "shadow_color",
+            "aria-label": "",
+            "type": "color_picker",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69b18ca61e425",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "rgba(62, 15, 40, 0.25)",
+            "enable_opacity": 1,
+            "return_format": "string",
+            "allow_in_bindings": 1,
+            "show_custom_palette": 0,
+            "show_color_wheel": 1,
+            "custom_palette_source": "",
+            "palette_colors": ""
+        },
+        {
+            "key": "field_69b18ed71e427",
+            "label": "Shadow X",
+            "name": "faq_shadow_x",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69b18ca61e425",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69b18ef41e428",
+            "label": "Shadow Y",
+            "name": "faq_shadow_y",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69b18ca61e425",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 2,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69b18f0e1e429",
+            "label": "Shadow Blur",
+            "name": "faq_shadow_blur",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69b18ca61e425",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 4,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69b18f221e42a",
+            "label": "Shadow Spread",
+            "name": "faq_shadow_spread",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69b18ca61e425",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "min": "",
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69b18c8b1e424",
+            "label": "Enable Borders?",
+            "name": "faq_border_enabled",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No",
+            "ui": 1
+        },
+        {
+            "key": "field_faq_border_radius",
+            "label": "Accordion Border Radius",
+            "name": "faq_border_radius",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Corner radius of each accordion card.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69b18c8b1e424",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "0px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "0px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69b19310458d0",
+            "label": "Accordion Border Width",
+            "name": "faq_border_width",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Border Width of each accordion card.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69b18c8b1e424",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "0px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69b19334458d1",
+            "label": "Accordion Border Color",
+            "name": "faq_border_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Border color of each accordion card.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_69b18c8b1e424",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69de6ab945d66",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Accordion Spacing<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Control padding inside accordion items and gaps between them.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_faq_padding_x",
+            "label": "Padding X — Desktop",
+            "name": "faq_padding_x",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Horizontal padding on desktop (lg breakpoint).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "40px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_faq_padding_y",
+            "label": "Padding Y — Desktop",
+            "name": "faq_padding_y",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Vertical padding on desktop (lg breakpoint).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "25px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "25px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_faq_padding_mobile",
+            "label": "Padding — Mobile",
+            "name": "faq_padding_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Padding on mobile.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "20px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_faq_item_gap",
+            "label": "Gap Between Items",
+            "name": "faq_item_gap",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Margin-top between accordion cards.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "10px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "10px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69de6b0424252",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Accordion Typography<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Control Size and Weight for the accordion section header and content.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_faq_typography_message",
+            "label": "Header Typography",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Size and Weight for the accordion section header.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_faq_header_size_mobile",
+            "label": "Header Size — Mobile",
+            "name": "faq_header_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "18px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "18px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_faq_header_size_md",
+            "label": "Header Size — Tablet",
+            "name": "faq_header_size_md",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "20px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_faq_header_size_lg",
+            "label": "Header Size — Desktop",
+            "name": "faq_header_size_lg",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "22px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "22px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69b0430277898",
+            "label": "Header Font Weight",
+            "name": "faq_header_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 600,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69b046249ea79",
+            "label": "Content Typography",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Size and Weight for the accordion section content.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69b0437477899",
+            "label": "Accordion Text Size",
+            "name": "faq_text_size",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Font Size for Accordion text.",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "small": "Small",
+                "medium": "Medium",
+                "large": "Large"
+            },
+            "default_value": "medium",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_components_tab_featured_news",
+            "label": "Posts",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_69cbfb1f2303c",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Featured Post<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Control the layout, colors, image size, and content panel styles for the Featured Post block across your site<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_fn_layout_message",
+            "label": "Layout",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Controls the image\/content split ratio, minimum heights per breakpoint, and the top margin above the card row.",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_fn_image_width",
+            "label": "Image Panel Width",
+            "name": "fn_image_width",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Width of the left image column on desktop. E.g. <code>60%<\/code>",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "60%",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "60%",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_fn_min_height_desktop",
+            "label": "Min Height — Desktop",
+            "name": "fn_min_height_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Minimum height for both panels on desktop.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "373px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "373px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_fn_min_height_tablet",
+            "label": "Min Height — Tablet",
+            "name": "fn_min_height_tablet",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Fixed height of the image on tablet (md breakpoint).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "30em",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "30em",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_fn_min_height_mobile",
+            "label": "Min Height — Mobile",
+            "name": "fn_min_height_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Fixed height of the image on mobile.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20em",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "20em",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_fn_top_margin",
+            "label": "Top Margin (card row)",
+            "name": "fn_top_margin",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Space above the featured card row.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "40px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_fn_eyebrow_margin",
+            "label": "Eyebrow Bottom Margin",
+            "name": "fn_eyebrow_margin",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Space below the eyebrow before the title.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "20px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "20px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_fn_content_panel_message",
+            "label": "Content Panel",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Padding and background color for the right-hand content panel.",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_fn_panel_padding_y",
+            "label": "Vertical Panel Padding — Desktop",
+            "name": "fn_panel_padding_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Vertical padding of the content panel on desktop.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "67px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "67px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_fn_panel_padding_x",
+            "label": "Horizontal Panel Padding — Desktop",
+            "name": "fn_panel_padding_x_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Horizontal padding of the content panel on desktop.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "58px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "58px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_fn_panel_padding_mobile",
+            "label": "Panel Padding — Mobile",
+            "name": "fn_panel_padding_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Uniform padding of the content panel on mobile.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "2.5rem",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "2.5rem",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_fn_colors_message",
+            "label": "Colors",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Text and hover colors used inside the featured card.",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_fn_title_color_preset",
+            "label": "Title Color",
+            "name": "fn_title_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Default color for the post title.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_fn_title_hover_color_preset",
+            "label": "Title Hover Color",
+            "name": "fn_title_hover_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color for the post title on hover.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_fn_eyebrow_color_preset",
+            "label": "Eyebrow Color",
+            "name": "fn_eyebrow_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color for the eyebrow \/ subheading text.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69cbe7a7ef1ca",
+            "label": "Post Description Color",
+            "name": "fn_postdescr_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Default color for the post title.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "foreground",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_fn_panel_bg_preset",
+            "label": "Panel Background Color",
+            "name": "fn_panel_bg_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color of the right content panel.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "accent",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_fn_image_message",
+            "label": "Image",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Controls the image panel background-position and optional hover zoom effect.",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_fn_image_position",
+            "label": "Image Position",
+            "name": "fn_image_position",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Default <code>background-position<\/code> for the image panel.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "center center": "Center",
+                "top center": "Top",
+                "bottom center": "Bottom",
+                "left center": "Left",
+                "right center": "Right"
+            },
+            "default_value": "center center",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_fn_zoom_enabled",
+            "label": "Enable Hover Zoom",
+            "name": "fn_zoom_enabled",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Adds a subtle scale-up on hover for the image overlay link.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "allow_in_bindings": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No",
+            "ui": 1
+        },
+        {
+            "key": "field_fn_zoom_scale",
+            "label": "Hover Zoom Scale",
+            "name": "fn_zoom_scale",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "CSS scale value, e.g. <code>1.05<\/code>. Only used when zoom is enabled.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_fn_zoom_enabled",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.05",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "1.05",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_fn_button_message",
+            "label": "Button Row",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Margin above the button group inside the content panel.",
+            "esc_html": 0,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_fn_btn_margin_top",
+            "label": "Button Row Top Margin",
+            "name": "fn_btn_margin_top",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Space above the buttons inside the content panel.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "40px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69ce87632b687",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Posts Feed<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Control the layout, colors, image sizing, and content panel styling for the Posts Feed across your site.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69ce884e2b688",
+            "label": "Content Panel",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Padding and background color for the right-hand content panel for posts.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69ce89832b689",
+            "label": "Vertical Panel Padding — Desktop",
+            "name": "post_panel_padding_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Vertical padding of the content panel on desktop.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "67px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69ce89a72b68a",
+            "label": "Horizontal Panel Padding — Desktop",
+            "name": "post_panel_padding_x_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Horizontal padding of the content panel on desktop.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "58px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69ce89dc2b68b",
+            "label": "Panel Padding — Mobile",
+            "name": "post_panel_padding_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Uniform padding of the content panel on mobile.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "2.5rem",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "2.5rem",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69ce8b612b68d",
+            "label": "Colors",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Text and hover colors used inside the post.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69ce8b702b68e",
+            "label": "Title Color",
+            "name": "post_title_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Default color for the post title.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "secondary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69ce8b732b68f",
+            "label": "Title Hover Color",
+            "name": "post_title_hover_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color for the post title on hover.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69ce8b812b690",
+            "label": "Eyebrow Color",
+            "name": "post_eyebrow_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Color for the eyebrow \/ subheading text.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "primary",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69ce8b942b691",
+            "label": "Post Description Color",
+            "name": "post_postdescr_color_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Default color for the post title.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "foreground",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69ce8b3d2b68c",
+            "label": "Panel Background Color",
+            "name": "post_panel_bg_preset",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Background color of the right content panel.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "primary": "Primary",
+                "primary-light": "Primary Light",
+                "primary-dark": "Primary Dark",
+                "secondary": "Secondary",
+                "secondary-light": "Secondary Light",
+                "secondary-dark": "Secondary Dark",
+                "tertiary": "Tertiary",
+                "tertiary-light": "Tertiary Light",
+                "tertiary-dark": "Tertiary Dark",
+                "quaternary": "Quaternary",
+                "quaternary-light": "Quaternary Light",
+                "quaternary-dark": "Quaternary Dark",
+                "quinternary": "Quinternary",
+                "quinternary-light": "Quinternary Light",
+                "quinternary-dark": "Quinternary Dark"
+            },
+            "default_value": "tertiary-dark",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_69d3dabd04d0d",
+            "label": "Counters",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_69de6c64435a0",
+            "label": "",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<h3 style='margin:0 0 15px 0;padding:12px;background:#2271b1;color:white;border-radius:4px;'>Counters Typography<\/h3><p style='margin:0;padding:10px;background:#f9f9f9;'>Controls the size and font weight of the counter title.<\/p>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_69d3dfed8ff75",
+            "label": "Counter Title Size — Desktop",
+            "name": "counters_title_size_lg",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "48px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "48px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69d3dfe38ff74",
+            "label": "Counter Title Size — Tablet",
+            "name": "counter_title_size_md",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "40px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "40px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69d3dfd98ff73",
+            "label": "Counter Title Size — Mobile",
+            "name": "counter_title_size_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "36px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "36px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69d3e1348ff77",
+            "label": "Counter Title Line Height — Desktop",
+            "name": "counters_title_lh_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.2",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "1.2",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69d3e1538ff78",
+            "label": "Counter Title Line Height — Mobile",
+            "name": "counters_title_lh_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1.1",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "1.1",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69d3e1998ff79",
+            "label": "Counter Title Letter Spacing — Desktop",
+            "name": "counters_title_ls_desktop",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "-0.5px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "-0.5px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69d3e23f8ff7a",
+            "label": "Counter Title Letter Spacing — Mobile",
+            "name": "counters_title_ls_mobile",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "-0.7px",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "-0.7px",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_69d3dff68ff76",
+            "label": "Counter Title Font Weight",
+            "name": "counter_title_font_weight",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "100": "Thin (100)",
+                "300": "Light (300)",
+                "400": "Regular (400)",
+                "500": "Medium (500)",
+                "600": "Semi Bold (600)",
+                "700": "Bold (700)",
+                "800": "Extra Bold (800)",
+                "900": "Black (900)"
+            },
+            "default_value": 400,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "theme-components"
+            }
+        ]
+    ],
+    "menu_order": 10,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Controls styles for block components: icon cards, general cards, faqs, etc.",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1777559383
+}

@@ -1,0 +1,15 @@
+{
+    "name": "acf/news",
+    "title": "News",
+    "description": "A section with a heading, description, and buttons.",
+    "category": "armada-hoffer",
+    "icon": "book",
+    "keywords": ["info news", "newsroom", "post block", "press releases"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "news.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}

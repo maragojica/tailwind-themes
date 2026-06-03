@@ -1,0 +1,100 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "background",
+					"color": "#ffffff",
+					"name": "Background"
+				},
+				{
+					"slug": "foreground",
+					"color": "#000000",
+					"name": "Foreground"
+				},				
+				{
+					"slug": "primary",
+					"color": "#999999",
+					"name": "Primary"
+				},
+				{
+					"slug": "primary-light",
+					"color": "#d9d8d8",
+					"name": "Primary Light"
+				},
+				{
+					"slug": "primary-dark",
+					"color": "#3a3a3a",
+					"name": "Primary Dark"
+				},
+				{
+					"slug": "secondary",
+					"color": "#767676",
+					"name": "Secondary"
+				},
+				{
+					"slug": "secondary-light",
+					"color": "#9b9b9b",
+					"name": "Secondary Light"
+				},
+				{
+					"slug": "secondary-dark",
+					"color": "#545454",
+					"name": "Secondary Dark"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#545454",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "tertiary-light",
+					"color": "#ffffff",
+					"name": "Tertiary Light"
+				},
+				{
+					"slug": "tertiary-dark",
+					"color": "#000000",
+					"name": "Tertiary Dark"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#d51920",
+					"name": "Quaternary"
+				},				
+				{
+					"slug": "quaternary-light",
+					"color": "#e01a5c",
+					"name": "Quaternary Light"
+				},
+				{
+					"slug": "quaternary-dark",
+					"color": "#720925",
+					"name": "Quaternary Dark"
+				},
+				{
+					"slug": "quinternary",
+					"color": "#f89928",
+					"name": "Quinternary"
+				},
+				{
+					"slug": "quinternary-light",
+					"color": "#f9e127",
+					"name": "Quinternary Light"
+				},				
+				{
+					"slug": "quinternary-dark",
+					"color": "#a57418",
+					"name": "Quinternary Dark"
+				}				
+
+			]
+		},
+		"layout": {
+			"contentSize": "81.25rem",
+			"wideSize": "89.375rem"
+		}
+	}
+}

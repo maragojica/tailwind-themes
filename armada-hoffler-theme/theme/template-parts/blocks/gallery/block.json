@@ -1,0 +1,15 @@
+{
+    "name": "acf/gallery",
+    "title": "Gallery",
+    "description": "gallery Slider",
+    "category": "lazarus-design-team",
+    "icon": "embed-photo",
+    "keywords": ["gallery", "gallery slider"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "gallery.php"
+    },
+    "supports": {
+        "anchor": true
+    } 
+}
